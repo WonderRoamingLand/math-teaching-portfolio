@@ -1,0 +1,21 @@
+*{box-sizing:border-box}body{font-family:"Segoe UI","Microsoft YaHei",sans-serif;color:#111d36;overflow:hidden}
+main{height:100vh;height:100dvh;display:flex;flex-direction:column}iframe{width:100%;flex:1;min-height:0;border:none}
+nav,nav div,nav a,strong{display:flex;align-items:center}nav{justify-content:space-between;gap:8px;min-height:54px;padding:7px max(20px,calc((100vw - 1160px)/2));border-bottom:1px solid #e2e6ef;background:#f8f9fc;font-size:14px}
+strong{flex:1;gap:8px}strong{font-size:16px}strong svg{color:#24365b;width:22px;height:22px}
+a{gap:7px;white-space:nowrap;text-decoration:none;color:#46546c;padding:8px 15px;border-radius:8px;font-weight:600}
+svg{width:17px;height:17px}nav div{gap:6px}a:hover{color:#152342;background:#edf0f5}a[aria-current]{color:var(--ink);background:var(--paper)}
+
+@media(max-width:870px){strong{display:none}nav{padding:6px 14px;min-height:48px}}
+@media(max-width:560px){nav{font-size:13px;gap:2px;padding:6px 8px}nav div{flex:1;justify-content:space-around;gap:0}a{padding:8px;gap:4px}nav div svg{width:15px;height:15px}}
+@media(max-width:385px){nav div svg{display:none}nav{font-size:12px}}
+
+@media(max-width:510px){nav div svg{display:none}nav{padding-inline:3px}nav a{padding-inline:5px}}@media(max-width:345px){nav a{padding-inline:3px;font-size:11px}}
+
+@media(max-width:750px){nav div{flex:1;justify-content:space-between;gap:0}nav a{padding:8px 6px;gap:4px}}
+@media(max-width:610px){nav div svg{display:none}nav a{padding-inline:4px}nav{padding-inline:6px}}
+@media(max-width:410px){nav{padding-inline:2px;font-size:clamp(10px,3.05vw,12px)}nav a{padding-inline:2px}}
+
+@media(max-width:1040px){nav strong{display:none}nav div{flex:1;justify-content:space-between}nav a{padding-inline:9px}}
+@media(max-width:810px){nav a{padding-inline:5px;gap:4px}nav div{gap:0}}
+@media(max-width:700px){nav div svg{display:none}}
+@media(max-width:550px){nav div{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}nav a{justify-content:center;font-size:13px;padding:5px 0}nav{padding:4px 6px}}
