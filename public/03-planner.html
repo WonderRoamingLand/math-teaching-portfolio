@@ -108,6 +108,20 @@ main .hero .intro p,main .hero .copy p{font:400 clamp(15px,1.25vw,18px)/1.9 var(
 #case .result-title{font:700 22px/1.5 var(--project-font);color:#12372e;margin:32px 0 14px}
 #case .result-title+.realshots{margin-top:0}
 @media(max-width:650px){#case .result-title{font-size:19px;margin:22px 0 12px}}
+
+/* 目标推荐和课堂追问 */
+#capRows .sheet-line b{min-width:9.5em}
+.plan-row .choices{margin:14px 0}
+.choices>div{display:flex;flex-wrap:wrap;gap:4px}
+.choices button{font:600 14px/1.6 var(--project-font);padding:7px 12px}
+.probeQuestion,#probeResult p{font:400 15px/1.8 var(--project-font);color:#36594f;margin:12px 0 0}
+#probeResult{background:#fff;border:1px solid #d6e9e0;padding:16px;border-radius:10px}
+#probeResult strong{font-size:16px;color:#00674f}
+#probeResult p{margin-top:6px}
+.plan-sheet .sheet-line b{flex-shrink:0}
+@media(max-width:650px){.choices>div{width:100%}.choices button{flex:1 1 auto;padding:7px 5px;font-size:13px}.probeQuestion,#probeResult p{font-size:14px}#capRows .sheet-line b{min-width:0}#capRows .sheet-line{justify-content:space-between;gap:6px;flex-wrap:wrap}.plan-sheet .sheet-line b{min-width:0;max-width:43%;flex:0 0 6.5em}#capRows .sheet-line b{flex:auto}}
+
+.cap-result{margin-top:14px}
 </style>
 </head>
 <body>
@@ -248,9 +262,9 @@ function calc(){
  $('#points').textContent=t;$('#need').textContent=need.toFixed(2)+' 次';$('#ratio').textContent=(r*100).toFixed(1)+'%';
  slider.style.background='linear-gradient(to right,#008364 '+(t-121)/29*100+'%,#e0ebe4 0)';
  const el=$('.verdict');el.style.background=['#e7f6ec','#fff7df','#fceee8'][i];el.style.color=['#126448','#744a0d','#943f2b'][i];
- el.innerHTML='<b>'+['可行','有挑战','极为困难'][i]+'</b>'+['需求不超过可用课次的 80%，有余量安排巩固。','需求占比超过 80% 且不超过 120%，可以排课，需留出复盘时间。','需求占比超过 120%。在当前配置下停止排课，建议降低目标或增加可用时间。'][i];
+ el.innerHTML='<b>'+['可行','有挑战','极为困难'][i]+'</b>'+['需求不超过可用课次的 80%，有余量安排巩固。','需求占比超过 80% 且不超过 120%，可以排课，需留出复盘时间。','需求占比超过 120%。在这 32 次课内极难完成，建议调低目标或增加可用时间。'][i];
 }
-slider.oninput=calc;$('#reset').onclick=()=>{slider.value=140;calc()};calc();
+slider.oninput=calc;$('#reset').onclick=()=>{slider.value=slider.defaultValue;calc()};calc();
 }
 const links=all('nav a');function sync(){let at=0;links.forEach((a,n)=>{if($(a.hash).getBoundingClientRect().top<=135)at=n});if(innerHeight+scrollY>=document.documentElement.scrollHeight-3)at=links.length-1;links.forEach((a,n)=>{a.classList.toggle('active',n===at);if(n===at)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}
 addEventListener('scroll',sync,{passive:true});addEventListener('resize',sync);sync();
@@ -280,13 +294,41 @@ const chapters=stages.map((s,i)=>'<div class="term-label"><b>'+s.name+'</b><span
 const sampleSchedule='<div class="plan-sheet"><div class="plan-select"><div role="group" aria-label="选择学期">'+stages.map((s,i)=>'<button data-season="'+i+'">'+s.name+'</button>').join('')+'</div><select aria-label="查看课次" id="session"></select></div><div id="period" aria-live="polite"></div></div>';
 const sampleProof='<button class="audit" data-photo="3"><img src="'+files[3]+'" alt="秋季课表逐课核对表"><span>查看大图 ↗</span></button>';
 const finalPics='<div class="mini-proof">'+names.slice(0,3).map((n,i)=>'<button data-photo="'+i+'" aria-label="查看'+n+'"><img src="'+files[i]+'" alt="'+n+'"></button>').join('')+'</div>';
+const caps=[
+ ['成绩 ＜ 80 分','最多提高 30 分'],
+ ['80 分 ≤ 成绩 ≤ 105 分','最多提高 20 分'],
+ ['105 分 ＜ 成绩 ≤ 115 分','最多提高 15 分'],
+ ['115 分 ＜ 成绩 ≤ 135 分','最多提高 10 分'],
+ ['成绩 ＞ 135 分','最多提高 5 分']
+];
+const switcher=(label,group,choices)=>'<div class="plan-select choices"><div role="group" aria-label="'+label+'">'+choices.map((name,i)=>'<button type="button" data-'+group+'="'+i+'">'+name+'</button>').join('')+'</div></div>';
+const capPanel='<div class="plan-sheet" id="capRows"><h4>按当前成绩查推荐上限</h4>'+
+ caps.map(([key,val])=>'<div class="sheet-line"><b>'+key+'</b><span>'+val+'</span></div>').join('')+
+ '<div class="total cap-result">120 分起步　推荐上限 130 分</div></div>';
+const trial='<div class="calc"><div class="bar"><h3>同一起点，试算不同目标</h3><button id="reset" class="textbtn">'+icon('spin')+' 重置</button></div><p>固定当前成绩 120 分、可用课次 32 次。拖动滑块试算自定目标。</p><div class="bar target"><label for="score">目标分数</label><output id="points" for="score">130</output></div><input id="score" type="range" min="121" max="150" value="130" aria-label="目标分数"><div class="bar ends"><span>121 分</span><span>150 分</span></div><div class="calcdata"><div>估算需求<strong id="need"></strong></div><div>可用课次<strong>32 次</strong></div><div>需求占比<strong id="ratio"></strong></div></div><div class="verdict" aria-live="polite"></div></div>';
+const probes=[
+ ['说不出条件','先补判定定理','给出平面内两条平行直线，让学生在同一平面内画一条与它们都垂直的直线。这条直线就在平面内，说明还得要求原来的两条直线相交。'],
+ ['会说却漏写','练习写全证明','让学生在图上标出交点，写清两条直线都在平面内、相交且都与待证直线垂直。换一幅图，检查能否独立写全。'],
+ ['能独立证明','换题检查迁移','换一组已知条件，让学生自己找出两条相交直线。若仍能完整证明，就减少同类练习，再查计算和综合题后半问。']
+];
+const probePanel='<div class="plan-sheet"><h4>课堂试问 · 换一种回答，看建议怎么变</h4><p class="probeQuestion">一条直线垂直于平面内的两条直线，就一定垂直于这个平面吗？</p>'+switcher('模拟学生作答','probe',probes.map(x=>x[0]))+'<div id="probeResult" aria-live="polite"></div></div>';
+function choose(group,run){
+ const buttons=all('[data-'+group+']');
+ function select(i){buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));run(i)}
+ buttons.forEach((b,i)=>b.onclick=()=>select(i));if(buttons.length)select(0)
+}
+function setupEvidence(){
+ choose('probe',i=>{$('#probeResult').innerHTML='<strong>'+probes[i][1]+'</strong><p>'+probes[i][2]+'</p>'})
+}
 const sections=[
  [[list('本次测试 · 学情记录',[['年级与教材','高二上学期　人教 B 版'],['校内进度','刚开始学空间向量'],['近期成绩','期末考试 120 / 150 分'],['学习意愿','较弱'],['薄弱环节','未提供错题或试卷'],['目标与期限','未指定，由系统推荐']]),'老师提供学情，AI 核对关键信息','老师提供<strong>年级、教材版本、校内进度、近期成绩和学习意愿</strong>。还可以补充目标分、达成时间和薄弱环节，或附上试卷与作答过程。','AI 借助'+skill11+'整理信息，只追问缺失或有歧义的内容。本例第二轮补齐了教材版本，确认学校刚开始讲空间向量。','<strong>未指定目标分和期限</strong>，下一步根据当前成绩和可用课次测算目标。']],
- [['<div class="calc"><div class="bar"><h3>目标可行性测算</h3><button id="reset" class="textbtn">'+icon('spin')+' 重置</button></div><p>固定起点 120 分和 32 次课，拖动目标分查看难度。</p><div class="bar target"><label for="score">目标分数</label><output id="points" for="score">140</output></div><input id="score" type="range" min="121" max="150" value="140" aria-label="目标分数"><div class="bar ends"><span>121 分</span><span>150 分</span></div><div class="calcdata"><div>估算需求<strong id="need"></strong></div><div>可用课次<strong>32 次</strong></div><div>需求占比<strong id="ratio"></strong></div></div><div class="verdict" aria-live="polite"></div></div>','140 分是怎么定的？','学生没有指定目标。AI 借助'+skill11+'，从 120 分起算，按本次规则最多上调 20 分。<strong>140 分是推荐目标，能否达到要看后续测验。</strong>','每提高 10 分按 12 次课估算。提高 20 分需要 24 次，再考虑提分任务和额外巩固时间，估算为 24 × 1.15 × 1.30 = <strong>35.88 次</strong>。'],
- [list('本次推荐 · 140 分',[['估算需求','35.88 次'],['标准配置','32 次 × 2 小时'],['需求差额','3.88 次'],['需求占比','约 112%'],['难度判定','有挑战']]),'为什么最终安排 32 次课？','按本次规则，估算需求比标准配置多 3.88 次，差额不足 5 次，<strong>采用 32 次课的配置</strong>。需求占比约为 112%，落在“有挑战”区间。','教研人员需要确认学生能否完成课后复习，再根据阶段测验调整目标。']],
- [[list('本次诊断 · 先核实失分原因',[['已知信息','期末 120 / 150 分，空间向量刚开课'],['待核实','哪一道题、哪一步丢分'],['优先检查','立体几何证明中的关键条件'],['复习建议','先练证明和计算，再练综合题的后半问']]),'从已有证据判断训练重点','AI 借助'+skill11+'对照考试成绩和实际进度。<strong>总分能说明距推荐目标还差 20 分，不能说明这 20 分丢在什么题上。</strong>本例没有试卷，先列出需要核实的问题。','例如，证明线面垂直时，学生是否说明了平面内的两条直线相交？如果老师补充错题和解题过程，AI 再借助'+skill12+'定位第一处错误。'],
- [list('本次建议 · 一道题怎么练',[['课上','对照几何证法与向量解法'],['课后','合上答案，独立写出第一步'],['隔天','换一个条件，判断原方法能否沿用']]),'把诊断转成可检查的学习任务','结合学生的学习意愿，AI 建议<strong>每次课只留一道能独立重做的题</strong>。先让学生解释用到了哪些条件，再检查证明和计算过程。','老师根据学生的实际作答调整下一次课。如果关键条件已经写全，就把练习重点移到综合题的后半问。']],
- [[list('教材与大纲 · 人教 B 版',[['测试日期','2026 年 12 月 18 日'],['秋季阶段','高二暑秋大纲　·　按小时计'],['寒假阶段','高二寒春大纲　·　按课次计'],['暑秋第 15 行','空间向量及其运算　0.8–1 小时'],['暑秋第 16 行','空间向量基本定理　0.8–1 小时']]),'按大纲选课，按校内进度排顺序','AI 借助'+skill11+'匹配高二暑秋、寒春两份大纲。程序按<strong>当前的 120 分</strong>读取对应层级和基础内容。','根据诊断建议，先复习线面关系，再用坐标表示空间向量。同一道题分别用几何法和向量法证明，检查每一步的依据。教研人员复核先后顺序，避免提前使用尚未学过的方法。'],
+ [[capPanel,'先区分指定目标和系统推荐','老师给出目标分或希望提高的分数时，AI 保留这个目标，评估难度。没有指定目标时，AI 借助'+skill11+'，按<strong>当前常态成绩</strong>查出最多建议提高多少分。','把起点加上提分上限，最高取满分 150 分，再向下取到 5 的整数倍。由高到低逐个试算，<strong>优先选需求占比在 80% 到 120% 之间的最高目标</strong>。没有候选落在这个区间时，仍在上限内选合理目标。'],
+ [list('每提高 10 分，预计需要多少次课？',[['0 到 60 分','7–11 次，取中值 9 次'],['60 到 110 分','8–12 次，取中值 10 次'],['110 到 120 分','9–13 次，取中值 11 次'],['120 到 150 分','10–14 次，取中值 12 次']]),'把分差换算成课次，再判断难度','<strong>跨过几个分数段，就分几段算。</strong>例如从 100 分提到 115 分，前 10 分需要 10 次，后 5 分需要 11 × 0.5＝5.5 次，基础需求合计 15.5 次。','提分任务用 1.15 修正基础需求中值，学习意愿较弱时再乘 1.30，给巩固和复习留出时间。每次按 2 小时换算。用所需课次除以可用课次，再用所需时长除以可用时长，取两者中较高的比例。','<strong>占比不超过 80% 为可行，超过 80% 至 120% 为有挑战，超过 120% 为极为困难。</strong>'],
+ [trial,'120 分为什么推荐到 130 分？','120 分落在<strong>超过 115 分、不超过 135 分</strong>这一档，最多建议提高 10 分。先试算 130 分，基础需求为 12 次课。','考虑到本次目标是提分，学生学习意愿较弱，预计需要 12 × 1.15 × 1.30＝<strong>17.94 次课</strong>。完整规划的需求中值不超过 32 次时安排 32 次，超过时安排 40 次。','本例的需求占比为 17.94 ÷ 32 ≈ 56.1%，目标可行。即使课次有余量，<strong>推荐目标仍为 130 分</strong>，可用剩余时间巩固已学内容。']],
+ [[list('诊断依据 · 老师提供了哪些材料？',[['只有总分','结合年级和实际进度，列出待核实的问题'],['指出具体模块','聚焦该模块，区分想提高和确有困难'],['附试卷','核对题型、考点和卷面上能看到的批改'],['再附逐题得分','逐题计算扣分，找出失分集中的题型'],['再附答题卡','对照原始作答，找到第一处错误']]),'先看材料能支持哪些判断','AI 借助'+skill11+'，先核对<strong>考试前实际学过哪些内容</strong>，再根据能读到的材料缩小排查范围。老师提出想加强某一章时，先围绕这一章追问，保留其他可能。','有试卷可以知道考了什么，有逐题得分才能算清分数丢在哪里。拿到具体错题和作答后，AI 再借助'+skill12+'沿着学生的解法，依次检查条件、选法、推理、计算和表达。'],
+ [list('120 分离目标有多远？',[['本次失分','150 − 120 ＝ 30 分'],['目标允许失分','150 − 130 ＝ 20 分'],['还需提高','30 − 20 ＝ 10 分'],['已学内容','先查立体几何证明的依据和计算过程'],['后续新课','空间向量刚开课，随后再学坐标法']]),'要提高 10 分，先检查哪些步骤？','这次只有总分和进度，<strong>10 分是目标差距，具体扣在哪些题上还要核对</strong>。空间向量刚开课，不能把还没学过的坐标法列为失分原因。','为什么先查立体几何？线面垂直既是已学的证明题考点，也是后面建立空间直角坐标系的基础。先让学生写一道证明，观察能否找对直线、说清定理条件，再决定复习哪一步。'],
+ [probePanel,'找出最早卡住的一步，再决定怎么练','假设学生漏写“两条直线相交”，学生可能没理解判定条件，也可能只是书写不完整。<strong>老师先让学生口述理由，再请他独立写一遍</strong>。根据两次表现，AI 给出不同练习建议。','有多道错题时，优先处理反复扣分、分值较高、短期能改正或影响后续新课的步骤。本例学习意愿较弱，每次课先留一道能独立重做的题，隔天换条件再测。老师根据作答决定是否进入综合题。']],
+ [[list('教材与大纲 · 人教 B 版',[['测试日期','2026 年 12 月 18 日'],['秋季阶段','高二暑秋大纲　·　按小时计'],['寒假阶段','高二寒春大纲　·　按课次计'],['暑秋第 15 行','空间向量及其运算　0.8–1 小时'],['暑秋第 16 行','空间向量基本定理　0.8–1 小时']]),'按大纲选课，按校内进度排顺序','AI 借助'+skill11+'匹配高二暑秋、寒春两份大纲。AI 按<strong>当前的 120 分</strong>读取对应层级和基础内容。','根据诊断建议，先复习线面关系，再用坐标表示空间向量。同一道题分别用几何法和向量法证明，检查每一步的依据。教研人员复核先后顺序，避免提前使用尚未学过的方法。'],
  ['<div class="plan-sheet">'+chapters+'</div>','把两个阶段的学习任务分开','秋季跟随校内进度，复习立体几何后进入空间向量，平面解析几何安排到椭圆。<strong>双曲线、抛物线暂时后置。</strong>','寒假先预习数列，再学习导数和计数。程序把大纲中的课次换算成小时，教研人员检查前置知识和章节覆盖。'],
  [sampleSchedule,'短节合并，长节跨课','AI 借助'+skill11+'编排课表，程序将秋季 34 小时拆为 17 次，寒假 30 小时拆为 15 次。<strong>每次课的各项内容加起来必须是 2 小时。</strong>','例如，秋季第 7 次课把“空间向量及其运算”和“空间向量基本定理”各排 1 小时。寒假的“导数”分配 4 小时，跨第 6、7 两次课。'],
  [sampleProof,'把每次课对回大纲','程序逐次汇总时长，检查节名、课次和章节覆盖。教研人员对照测试表，确认<strong>大纲参考时长与实际分配时长</strong>分别记录，同一节跨课时没有重复计入。','这份规划覆盖 7 个章节，秋季与寒假共 32 次课、64 小时。两阶段分别从第 1 次课开始编号。'],
@@ -308,7 +350,7 @@ function step(i,scroll=false){
  $('.flow-nav').innerHTML=(i?'<button data-to="'+(i-1)+'">← 上一步　'+labels[i-1]+'</button>':'<span></span>')+(i<labels.length-1?'<button data-to="'+(i+1)+'">下一步　'+labels[i+1]+' →</button>':'<a href="#case">查看规划样例 ↑</a>');
  all('[data-to]').forEach(b=>b.onclick=()=>step(+b.dataset.to,true));
  all('[data-photo]').forEach(b=>b.onclick=()=>showImage(+b.dataset.photo));
- if($('#score'))setupCalc();if($('#session'))setSeason(0);
+ setupEvidence();if($('#score'))setupCalc();if($('#session'))setSeason(0);
  if(scroll)$('#workflow-tabs').scrollIntoView({block:'start'});
  sync()
 }

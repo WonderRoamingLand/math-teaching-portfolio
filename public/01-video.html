@@ -415,9 +415,9 @@ const walkthrough=[
 [
 [12,'缺少视频的题型清单','选题前需要准备什么？',null,null,'inputs']
 ],[
-[6,"半球与挖去倒圆锥的圆柱 · 方法演示","从学习目标倒推讲解方法","AI 借助技能「<code>edu-math-video</code>」对照知识树、教材和学习阶段，区分<strong>哪些步骤可以回顾，哪些推理必须展开</strong>。这节巩固课里，学生会用勾股定理，也会算柱、锥的体积，难点是给陌生几何体找一个能逐层比较的对象。","AI 先用教材里的半球示范。离底面 h 处的截面积是 π(R²−h²)，拆开就是 πR²−πh²。前一项对应圆柱，后一项对应倒圆锥。<strong>让学生看着切面移动，验证每个高度的面积都相等</strong>，再用祖暅原理比较体积。"],
-[21,"三份原卷与筛选对比","筛选能练到关键一步的例题","AI <strong>用“祖暅、牟合方盖、刘徽、截面面积”检索本地题库</strong>，逐题核对所需知识和解题步骤。三份试卷命中两道不同的题。","房山题需要读尚未学过的三视图。海淀和陈经纶考的是同一道题，学生只需判断截面积随高度变化的图象。AI <strong>保留牟合方盖的构型，补上从截面积求体积的一问。</strong>"],
-[1,"牟合方盖与球的体积","把教材和原题改编成两问","AI 参考人教 B 版必修第四册第 87 页的拓展阅读，<strong>第一问让学生自己算截面，第二问让学生自己找比较对象。</strong>球与方盖的截面积都有因子 4−h²，因此面积比始终是 π∶4。","取八分之一方盖，截面积为 4−h²。仿照半球的拆法，用棱长为 2 的小正方体减去一个倒四棱锥。AI 用符号计算验算，得到方盖体积 128/3、球体积 32π/3。"],
+[21,"三份原卷与筛选对比","从本地题库筛选例题","这节课要让学生用祖暅原理求体积。AI 借助技能「<code>edu-math-video</code>」，<strong>用“祖暅、牟合方盖、刘徽、截面面积”检索本地题库</strong>，再对照学习目标和已学知识筛选。三份试卷中有两道不同的题。","房山题要求读三视图，超出了这节课的已学范围。海淀和陈经纶考的是同一道题，学生只需判断截面积随高度变化的图象。<strong>这道题适合练习求截面积，但还缺少从截面积推到体积的一步。</strong>"],
+[1,"牟合方盖与球的体积","把原题改成两问，完整求解并验算","AI 先对照学习目标，找出原题没考到的那一步。想看学生的推理，就<strong>把选择改为推导</strong>，让学生写出依据。推理跨度大，就<strong>把中间结果单独设问</strong>。原题只考到一半，就<strong>追加一问</strong>，让学生用上刚得到的结论。","AI 保留海淀题中牟合方盖的构型，结合人教 B 版必修第四册第 87 页的拓展阅读，第一问让学生计算球与方盖的截面积。两者分别为 π(4−h²) 和 4(4−h²)，面积比恒为 π∶4。由祖暅原理的比例形式，体积比也是 π∶4。",null,"<strong>知道了体积比，求球的体积还缺什么？</strong>还缺方盖的体积。第二问让学生取八分之一方盖，它的截面积是 4−h²。从棱长为 2 的正方体中挖去倒四棱锥，每层恰好也剩下 4−h²。由祖暅原理，八分之一方盖的体积为 8−8/3＝16/3。AI 验算得到整个方盖的体积为 128/3，球的体积为 32π/3。"],
+[6,"半球与挖去倒圆锥的圆柱 · 方法演示","从例题解法中提炼方法，写成逐步追问","例题解完后，AI 从“为什么能想到挖去一个倒四棱锥”往回推。线索就在 4−h² 里。把具体数字和图形拿掉，就能提炼出通法。<strong>先算任意高度的截面积，再把式子拆成两项，分别找出对应的几何体。</strong>","备课时先从例题提炼方法，讲课时则先用更熟悉的半球示范。半球半径为 R，从底面量起，在任意高度 h 处，由勾股定理得截面积 π(R²−h²)＝πR²−πh²。πR² 是圆柱的截面积，讲稿顺势追问<strong>“那 πh² 对应哪个几何体的截面？”</strong>",null,"πh² 是半径为 h 的圆的面积，半径得从 0 起随高度等量增加。于是取底面半径和高均为 R 的圆柱，挖去一个倒圆锥，锥顶在下底面圆心，锥底与上底面重合。由相似三角形，截面半径 r 满足 r/R＝h/R，即 r＝h。<strong>剩下的圆环面积恰好是 πR²−πh²</strong>，在任意高度都与半球的截面积相等。由祖暅原理，两者等体积。"],
 [18,"第 7 道互动题 · 脚本预览","在给出结论前，让学生选下一步","AI 把容易出错的判断改成定帧题，<strong>每次只问一步，用常见误解设计干扰项。</strong>第 7 题停在算出剩余部分的截面积 h² 时，先让学生选几何体，再展示构造。","选正四棱柱，提示它的截面积不随高度变化。选圆锥，提醒学生对照刚才的圆截面公式 πh²。选对倒四棱锥后，继续演示边长为 h 的正方形怎样随高度变化。"]
 ],[
 [22,"原课脚本 · Visual Studio Code","把讲解写成口播、板书和动画指令","AI 借助技能「<code>edu-math-video</code>」编写 <code>make_lesson.py</code>，按讲方法、读题、解题、点评组织脚本。<strong>每句讲解都对应画面上的动作。</strong>","以开场为例，<code>say</code> 保留字幕中的体积公式，<code>speak</code> 把分数改成口语读法，<code>do</code> 里的 <code>write</code> 把两个公式写到锥体和球的旁边。"],
@@ -495,7 +495,7 @@ function stage(i,focus=false){
  activeStep=i;paperIndex=0;
  $('stepbody').innerHTML=walkthrough[i].map(([id,cap,title,first,second,mode,extra],k)=>`<article class="panel">
  <div class="scene">${scene(id,cap,k)}</div>
- <div class="explain"><h3>${mode==='inputs'?'':'<span>0'+(k+1)+'</span>'}${title}</h3>${mode==='inputs'?materials:'<p>'+first+'</p><p>'+second+'</p>'}${mode==='review'?reviewPanel():mode==='check'?'<p>'+extra+'</p>':''}</div></article>`).join('')+
+ <div class="explain"><h3>${mode==='inputs'?'':'<span>0'+(k+1)+'</span>'}${title}</h3>${mode==='inputs'?materials:'<p>'+first+'</p><p>'+second+'</p>'}${mode==='review'?reviewPanel():extra?'<p>'+extra+'</p>':''}</div></article>`).join('')+
  '<button class="continue" onclick="stage('+(i+1)%labels.length+',true)">'+(i===labels.length-1?'回到输入环节 ↑':'下一步　'+labels[i+1]+' →')+'</button>';
  all('#steps button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
  if(focus){$('process').scrollIntoView({block:'start',behavior:'instant'});all('#steps button')[i].focus({preventScroll:true})}

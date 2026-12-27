@@ -104,7 +104,7 @@ main .hero .intro p,main .hero .copy p{font:400 clamp(15px,1.25vw,18px)/1.9 var(
 .originalCourse{width:100%;display:block;height:790px;border:none}
 .originalCourse:fullscreen,.wide-view .originalCourse{width:100vw;height:100dvh!important}
 .wide-view{position:fixed;inset:0;z-index:60}.wide-open{overflow:hidden}#exitWide{position:fixed;z-index:61;top:10px;right:18px;background:#fff;border:1px solid #ddd;border-radius:7px;padding:7px 12px}
-#design .steps{gap:5px;scroll-margin-top:90px}
+#design .steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;scroll-margin-top:90px}
 #design .steps button{font-family:var(--project-font);text-align:center;font-size:16px;padding:12px 2px}
 #design .steps small{font:600 13px var(--project-font);margin-right:10px}
 #designBody{background:white;border:1px solid var(--edge);border-radius:20px;margin-top:18px;padding:0 32px}
@@ -167,7 +167,7 @@ main .hero .intro p,main .hero .copy p{font:400 clamp(15px,1.25vw,18px)/1.9 var(
 </div></section>
 <section id="design" class="wrap zone">
 <div class="num">02 <i></i> DESIGN</div><div class="heading"><h2>设计过程：从知识点到一节交互课</h2></div>
-<div class="steps" role="group" aria-label="设计过程四个环节"></div>
+<div class="steps" role="group" aria-label="设计过程三个环节"></div>
 <div id="designBody"></div>
 </section>
 </main>
@@ -322,7 +322,7 @@ function figure(stage,clickable=false){
 })();
 
 ;(()=>{
- const steps=['输入环节','备课设计','生成预览','审查复测'];
+ const steps=['输入环节','备课设计','预览与审查'];
  const skills=['high-school-interactive-math','high-school-interactive-math-info','high-school-interactive-math-auditor'];
  const skill=i=>'技能「<code>'+skills[i]+'</code>」';
  const diagram=i=>svg(figure(i),540,436);
@@ -346,15 +346,15 @@ function figure(stage,clickable=false){
  [[diagram(0),'AI 按规则生成备课方案','AI 借助'+skill(1)+'，从学习目标和学生已经学过的性质中提炼<strong>一项核心能力</strong>，再设计 2–4 个问题。每个问题安排 1–2 次操作，让学生先观察变化，再归纳规律。','本课围绕<strong>用平行关系补全截面</strong>设计四问。第一问判断相对面上的截面边有什么关系，第二问用这个关系找第三条边，第三问区分辅助线和截面边，第四问用周长检验截面是否完整。','正方体截面示例'],
  [plan,'生成四步任务','AI 把四问写成学生可以完成的操作，逐步指明<strong>从哪里开始、观察什么、如何判断对错</strong>。第二步给出 AN 和 MN，让学生从 A 出发，在 MN 所在面的相对面上找一条平行线。','第三步改从 M 出发。过 M 作 AN 的平行线，交 AD₁ 于 E。若学生把 ME 当作截面边，先提示他旋转正方体，观察 ME 是否落在正方体的某个面上。','四步任务'],
  [review,'审查方案','AI 借助'+skill(2)+'逐题检查数学依据、操作顺序和反馈。以第一问为例，必须说清<strong>两条截面边分别位于一组相对面上</strong>，否则学生可能误以为任意两条截面边都平行。','教研人员按学生的操作顺序试推一遍，核对每一步能否凭已有条件完成。发现跳步或提示泄露答案时，由 AI 修改并复查，教研人员确认后再生成预览。','备课审查原则']],
- [[diagram(2),'对照预览检查补边顺序','AI 借助'+skill(0)+'生成交互网页。教研人员从 A 出发试画，检查<strong>点名是否清楚、拖动是否跟手、松开后是否连到正确顶点</strong>。','两笔都画对后，截面边界应依次经过 A、N、M、D₁。','截面补全图','cube']],
- [[diagram(3),'核对辅助线和完整截面','AI 借助'+skill(2)+'，按备课信息检查题干、图形和作答反馈。教研人员用另一种作法复核数学结论。','过 M 作 AN 的平行线交 AD₁ 于 E。<strong>ME 是辅助线，完整截面是 ANMD₁。</strong>棱长为 2 时，周长应为 3√2＋2√5。','辅助线与截面边界'],
- [check,'试答、改选，再回退检查','AI 按审查项试答《共面和异面直线》，记录每一步的反馈和答题状态。教研人员对照原课复核。','<strong>答错可以改选，答对后才能进入下一步。</strong>返回已完成的题目时，选项和反馈都应保留。','原课审查记录','lines']]
+ [[diagram(2),'生成预览，列出需要实测的操作','AI 借助'+skill(0)+'把备课方案做成可操作的网页。每一步都要写清<strong>学生做什么、页面应该怎样回应</strong>，供后续审查时逐项核对。','以补全截面为例，学生从 A 连到 D₁，再从 D₁ 连到 M。第一笔正确后才能接着画第二笔。两笔完成，页面应显示闭合的截面 ANMD₁。','截面补全图','cube'],
+ [check,'AI 先审，逐项试错并记录结果','AI 借助'+skill(2)+'先核对题干、图形和答案，再以学生身份走一遍<strong>答错、改选、答对、回退</strong>。每一步都对照预期，记下实际表现和复现方法。','《共面和异面直线》的审查记录里，答错后可以改选，答对后选项锁定，回退时仍能看到原来的选择和反馈。该轮没有测窄屏，单独标为“未执行”，交给人工复核。','原课审查记录','lines'],
+ [diagram(3),'人工复核数学依据与操作体验','教研人员读完审查记录，先独立解题，再按学生的操作顺序试用。以正方体截面为例，过 M 作 AN 的平行线交 AD₁ 于 E。旋转图形可以看到，ME 穿过正方体内部，<strong>只能作辅助线，不能算进截面周长</strong>。','再试一次误连，检查提示能否让学生自己发现问题。正确边界是 ANMD₁，棱长为 2 时周长为 3√2＋2√5。发现问题后，AI 修改并重测，教研人员按原操作复查后确认。','辅助线与截面边界','cube']]
  ];
  const buttons=$('#design .steps'),body=$('#designBody');
  function draw(n,scroll){
   sel('#design .steps button',n);
   body.innerHTML=(n===0?inputs:rows[n].map(([pic,title,a,b,caption,jump],i)=>'<article class="designRow"><div class="designPic">'+pic+'<button data-zoom="'+i+'" aria-label="放大查看'+caption+'">查看大图 ↗</button></div><div class="designText"><h3>'+(rows[n].length>1?'<small>0'+(i+1)+'</small>':'')+title+'</h3>'+(n?'<p>'+a+'</p><p>'+b+'</p>':a)+(jump?'<button class="tryLesson" data-try="'+jump+'">体验原课 →</button>':'')+'</div></article>').join(''))+
-  '<div class="designNav">'+(n?'<button data-index="'+(n-1)+'">← 上一步　'+steps[n-1]+'</button>':'<span></span>')+(n<3?'<button data-index="'+(n+1)+'">下一步　'+steps[n+1]+' →</button>':'')+'</div>';
+  '<div class="designNav">'+(n?'<button data-index="'+(n-1)+'">← 上一步　'+steps[n-1]+'</button>':'<span></span>')+(n<steps.length-1?'<button data-index="'+(n+1)+'">下一步　'+steps[n+1]+' →</button>':'')+'</div>';
   if(scroll)buttons.scrollIntoView({block:'start'})
  }
  steps.forEach((title,i)=>{const b=document.createElement('button');b.innerHTML='<small>0'+(i+1)+'</small>'+title;b.onclick=()=>draw(i,false);buttons.append(b)});
