@@ -1,0 +1,647 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>高中数学互动教学视频</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}body{--ink:#111c3a;--blue:#244fff;--line:#dce3ef;--gray:#52617c;margin:0;color:var(--ink);font:16px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;background:linear-gradient(110deg,#fff 10%,#f3f7ff 85%,#edf2ff) top center/100% 620px no-repeat}button,a,input,select{font:inherit;color:inherit}button,a,select,input[type=range],summary{cursor:pointer}button,a{transition:.18s}button{background:none;border:0;padding:0}a{text-decoration:none}button:hover,a:hover,.active{color:var(--blue)}button:disabled{opacity:.4;cursor:default}button svg,label svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.wrap{width:min(1160px,89%);margin:auto}header{position:sticky;top:0;background:#ffffffef;backdrop-filter:blur(12px);z-index:9;border-bottom:1px solid #e5eaf5}nav,.links,.brand,.outline,.primary,.hero,figcaption,figcaption label,.stats,.bar,.pager,.filters,footer div,.row,#steps{display:flex;align-items:center}nav{height:76px;justify-content:space-between}.brand{font-weight:750;font-size:19px;gap:11px}.brand span{font-weight:400;color:#c3cbdb}.brand small{font-size:14px;color:var(--gray);font-weight:500}.links{gap:36px;font-size:15px;font-weight:550}.links a{position:relative}.links a.active:after{content:"";position:absolute;width:18px;height:3px;border-radius:2px;background:currentColor;bottom:-10px;left:calc(50% - 9px)}.outline,.primary,.pager button{display:inline-flex;border-radius:10px;border:1px solid #ccd5e6;gap:9px;justify-content:center;font-weight:600;background:white;padding:12px 23px;line-height:1.6}.outline:hover,.pager button:hover{border-color:var(--blue)}nav .outline{font-size:14px;padding:8px 15px}nav .outline svg{color:var(--blue)}.hero{padding:56px 0 52px;justify-content:space-between;position:relative}.intro{width:46%;z-index:1}.kicker,.eyebrow,.tag{font-size:14px;color:var(--blue);font-weight:650;letter-spacing:1px}.kicker span{padding:0 8px;color:#8eaaff}.kicker i{display:inline-block;width:24px;height:3px;vertical-align:middle;background:currentColor;margin-right:8px}h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(48px,5.05vw,74px);letter-spacing:-.044em;line-height:1.17;margin:19px 0 21px;font-weight:800}em{font-style:normal;color:var(--blue)}p{color:var(--gray);line-height:1.88}.intro p{max-width:450px;font-size:17px}.primary,.pager .primary{background:var(--blue);color:white;border-color:var(--blue);box-shadow:0 6px 15px #173cfa27}.primary:hover,.pager .primary:hover{background:#163dd8;color:white;transform:translateY(-2px)}figure{width:55%;margin-right:-1.2%;align-self:center;position:relative}figure:before{content:"";position:absolute;inset:-5%;background:radial-gradient(ellipse,#dfe9ff95,transparent 70%);z-index:-1}.drawing{width:100%;display:block}figcaption{justify-content:center;font-size:14px;gap:15px;margin:0 auto;width:85%;font-weight:600}figcaption label{gap:7px}figcaption svg{color:var(--blue)}input[type=range]{accent-color:var(--blue);margin:0;height:18px;width:44%}#value{font:italic 17px Georgia;color:#183fcf;width:91px}.stats{border:1px solid var(--line);background:white;box-shadow:0 10px 36px #1e39780b;border-radius:18px;padding:28px 0}.stats div{width:25%;text-align:center;line-height:1.2;font-size:15px;font-weight:550}.stats div+div{border-left:1px solid var(--line)}.stats strong{font:700 39px/1.1 "Segoe UI",Arial;letter-spacing:-1.4px}.stats small{display:block;font-weight:400;color:var(--gray);margin-top:9px;font-size:14px}.block{padding:85px 0}.eyebrow{font:700 13px/1.4 Arial;letter-spacing:2px}h2{font-size:clamp(29px,3vw,42px);line-height:1.35;letter-spacing:-.03em;margin:12px 0 30px}#player{position:relative;background:#111a32;border-radius:15px 15px 0 0;overflow:hidden;aspect-ratio:16/9}video{width:100%;display:block;height:100%}#cover,#quiz{position:absolute;inset:0;display:grid;place-items:center;background:#081e4b26;width:100%}#cover b{background:var(--blue);color:white;border-radius:50%;width:66px;line-height:66px;font-size:23px;padding-left:4px;box-shadow:0 3px 32px #13265c55}#cover:hover b{transform:scale(1.06)}#quiz{background:#0a1639ed;color:white;text-align:center;align-content:center;gap:10px}#quiz p,#quiz small{color:#cad9ff;font-size:.9em}#quiz h3{margin:0}#quiz button{padding:6px 18px;border:1px solid #abbbed;border-radius:8px}#quiz button:hover,#quiz .picked,#resume{color:white;background:var(--blue)}[hidden]{display:none!important}.bar{border-radius:0 0 15px 15px;padding:10px 15px;gap:13px;background:#101c39;color:white;font-size:13px;font-variant-numeric:tabular-nums}.bar button{white-space:nowrap;display:flex;align-items:center;justify-content:center;min-width:16px}.bar button:hover{color:#93baff}#seek{flex:1;min-width:20px;accent-color:#89a5ff}.caption{font-size:13px;margin-top:9px}h3{font-size:25px;line-height:1.45;margin:10px 0 16px}details p{margin-top:12px}.textbtn{color:var(--blue);margin-top:20px;font-weight:600}details{border:1px solid var(--line);border-radius:12px;padding:17px 22px;margin-top:24px}summary{font-weight:650}.band{background:#f4f7fe}#steps{gap:5px}#steps button{flex:1;padding:15px 5px;font-weight:650;border-bottom:2px solid var(--line)}#steps button[aria-pressed=true]{color:var(--blue);border-color:currentColor}#steps span{margin-right:10px;color:#8596b5;font-size:13px}.filters,.pager{gap:12px;flex-wrap:wrap;margin:24px 0}input:not([type=range]):not([type=checkbox]),select,.pager button{padding:10px 15px;border:1px solid var(--line);border-radius:8px;background:white;min-width:0;font-size:15px}.filters input{flex:1;min-width:190px!important}.row{gap:20px;min-height:68px;border-bottom:1px solid var(--line);font-size:14px;color:var(--gray);padding:10px 0}.row b{flex:1;color:var(--ink);font-size:16px}.num{color:var(--blue);font:600 14px monospace}.row a,.inside a{color:#1845e0;text-decoration:underline;text-underline-offset:4px}.row span{font-variant-numeric:tabular-nums}.pager span{margin-right:auto;font-size:14px;color:var(--gray)}.pager button{padding:7px 14px}.pager .primary{background:var(--blue)}footer{background:#111c3a;color:#ebf1ff;font-size:14px}footer div{justify-content:space-between;padding:31px 0}dialog{width:min(550px,94vw);border:0;padding:32px;border-radius:20px;color:var(--ink);max-height:90dvh}dialog::backdrop{background:#0813339c}dialog h2{font-size:30px;margin-bottom:12px}dialog p{font-size:14px}dialog .pager{margin-bottom:0}body:has(dialog[open]),body.large{overflow:hidden}.large #player,.large .bar{position:fixed;left:0;width:100vw;z-index:50;border-radius:0}.large #player{top:0;height:calc(100dvh - 50px)}.large .bar{bottom:0;height:50px}.large video{object-fit:contain}.inside{padding:20px 24px;background:#f3f7ff;border-radius:12px;font-size:15px;margin-top:18px}.inside p{margin:8px 0}.inside a{display:inline-block;margin:6px 14px 3px 0}
+@media(max-width:1020px){.wrap{width:92%}.links{gap:20px}.intro p{font-size:16px}.hero{padding:44px 0}.row{gap:12px;flex-wrap:wrap}.row b{min-width:30%}.row .subject{display:none}.block{padding:60px 0}figcaption{width:100%;gap:8px}}
+@media(max-width:800px){html{scroll-padding-top:62px}.wrap{width:90%}nav{height:62px}.links{display:none}.brand{font-size:17px;gap:7px}.brand svg{width:30px}.brand small,nav .outline{font-size:13px}nav .outline{padding:7px 10px;gap:4px}.hero{flex-direction:column;padding:35px 0 26px}.intro,figure{width:100%;margin:0}.intro p{max-width:550px;font-size:15px}.intro br:not(h1 br){display:none}h1{font-size:clamp(43px,10.7vw,58px);margin:13px 0 15px}.kicker{font-size:12px}figure{max-width:520px}.stats{padding:18px 0;flex-wrap:wrap;gap:22px 0}.stats div{width:50%;font-size:13px}.stats div:nth-child(3){border-left:none}.stats strong{font-size:30px}.stats small{font-size:13px;margin-top:6px}.block{padding:46px 0}h2{margin:9px 0 20px}h3{font-size:21px}.bar{gap:7px;font-size:11px;padding:9px}#quiz{gap:5px;font-size:13px}#quiz h3{font-size:16px}#quiz button{padding:4px 12px}#steps span{display:block;margin:0}#steps button{font-size:14px;padding:10px 0}.row{gap:8px 14px}.row b{min-width:75%}.filters select{max-width:100%}dialog{padding:22px}.caption,footer{font-size:12px}.inside{padding:15px}.pager{gap:7px}.pager button{font-size:13px}.tag{font-size:13px}.row span{font-size:13px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+#case{border-top:1px solid #dfe6f6;padding-top:64px}#steps{margin-bottom:26px}.picture{position:relative;width:100%;display:block;overflow:hidden;border-radius:10px;border:1px solid #e3ddcf}.picture img{width:100%;display:block;aspect-ratio:16/9}.ghead,.gfoot,#books,.bookgroup h3,.bookgroup summary{display:flex;align-items:center;gap:9px}#books button{font-size:14px;padding:6px 13px;border:1px solid var(--line);border-radius:8px}#books button[aria-pressed=true]{background:#eaf0ff;color:#1948ed;border-color:#94adff;font-weight:650}
+#gallery{width:min(1240px,96vw);padding:14px 20px;max-height:96dvh;border-radius:14px}#gphoto{display:block;width:100%;object-fit:contain;max-height:72dvh;margin:10px auto}.ghead,.gfoot{justify-content:space-between}.ghead{font-weight:650}.ghead button,.gfoot button{font-size:24px;line-height:1.3;padding:0 8px}.gfoot{font-size:14px}.gfoot button{background:#eff4ff;color:var(--blue);border-radius:7px}
+.stats{margin-bottom:24px}#books{margin-top:28px;display:grid;grid-template-columns:repeat(5,auto)}#books button{padding:10px 8px;font-size:15px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:10px;line-height:1.6}#books span{font-size:13px;color:var(--gray);font-variant-numeric:tabular-nums}
+@media(max-width:1160px){#books button{flex-direction:column;gap:2px}}#books button[aria-pressed=true] span{color:inherit}.filters{margin:16px 0}.filters input,.filters select{height:46px}.bookgroup{margin-top:30px}.bookgroup h3{font-size:21px}.bookgroup h3:before{content:'';height:20px;width:4px;background:var(--blue);border-radius:4px}.bookgroup h3 small{margin-left:5px}.bookgroup small{font-weight:450;color:var(--gray);font-size:14px;white-space:nowrap}.bookgroup details{margin:9px 0;padding:0;overflow:hidden;border-radius:10px}.bookgroup summary{padding:15px 22px;list-style:none;gap:18px}.bookgroup summary::-webkit-details-marker{display:none}.bookgroup summary:hover,.bookgroup details[open] summary{background:#f3f7ff}.bookgroup summary b{flex:1;font-weight:600}.bookgroup i{width:9px;height:9px;border:solid #778eb0;border-width:0 1.6px 1.6px 0;transform:rotate(45deg);margin:0 2px 4px}.bookgroup details[open] i{transform:rotate(225deg);margin:4px 2px 0}.unit{font-size:14px;color:var(--blue);min-width:50px}.courses{padding:0 23px}.row{min-height:56px}.row:last-child{border:0}.row b{font-weight:500}.empty{margin:26px 0}
+@media(max-width:990px){.row b{min-width:55%}}
+@media(max-width:800px){#case{padding-top:42px}#steps{gap:0;margin-bottom:16px}#steps button{font-size:13px;white-space:nowrap}#steps span{font-size:12px}.ghead,.gfoot{font-size:12px}#gallery{padding:12px}.ghead button,.gfoot button{padding:0 6px}.bookgroup summary{font-size:14px;padding:13px 11px;gap:9px}.bookgroup small,.unit{font-size:12px}.unit{min-width:38px}.bookgroup h3{font-size:18px}.courses{padding:0 12px}.row b{min-width:74%;font-size:15px}.row{gap:5px 10px;padding:12px 0}.row span{font-size:12px}.row span:nth-child(3){margin-left:33px}.row .textbtn{font-size:12px}#books{display:grid;grid-template-columns:1fr 1fr;gap:7px}#books button:first-child{grid-column:span 2}#books button{padding:8px 4px;font-size:13px}#books span{font-size:12px}#books button:first-child{flex-direction:row;gap:10px}.filters select,.filters input{width:100%;height:42px}.filters{gap:8px}.stats{margin-bottom:17px}}
+
+.sample-player{width:min(100%,960px);margin-inline:auto}.sample-player .caption{text-align:center}#case>.eyebrow,#case>h2{width:min(100%,960px);margin-inline:auto}
+
+#quiz{padding:14px;overflow:auto;align-content:safe center}#answers{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px}#answers .wrong{background:#993c35}#answers .correct{background:#156345}#feedback{line-height:1.45;max-width:38em}.bar output,.bar span{white-space:nowrap}
+@media(max-width:620px){#quiz{padding:7px;gap:5px}#quiz h3{font-size:14px}#answers{gap:4px}#quiz button{padding:4px 7px;font-size:12px}#feedback{font-size:12px}}
+
+.intro h1{margin-bottom:0}@media(max-width:500px){#case>h2{font-size:clamp(20px,6.9vw,29px)}.intro{padding-bottom:12px}}
+
+#steps{margin-top:22px;position:sticky;top:76px;z-index:5;background:#f4f7fe;margin-bottom:18px}
+#stepbody{padding:0 32px 24px;background:white;border:1px solid var(--line);border-radius:18px}
+.panel{display:grid;align-items:center;grid-template-columns:1.12fr 1fr;gap:4%;padding:34px 0;border-bottom:1px solid var(--line)}
+.explain,.scene{min-width:0}.explain p{font-size:15px;line-height:1.9}.explain p+p{margin-top:12px}.explain h3{display:flex;gap:12px;align-items:baseline;margin:0 0 15px;font-size:22px}.explain h3 span{font-size:15px;color:#3058ec;letter-spacing:.08em}
+.picture{cursor:zoom-in;border-color:#dfe5ee;box-shadow:0 3px 12px #1e397809}
+.picture:hover{border-color:#819efa;box-shadow:0 7px 23px #2241bd12}
+.picture img{height:auto;aspect-ratio:auto;object-fit:contain}.source{display:flex;gap:10px;align-items:baseline;justify-content:space-between;margin-top:11px;color:var(--gray);font-size:14px}.source small{font-size:13px}.source button{font-size:13px;color:#1744ea;flex:none}
+
+.continue{display:block;margin:23px 0 0 auto;color:#1744ea;font-weight:600}.continue:hover{text-decoration:underline}
+@media(max-width:960px){.panel{grid-template-columns:1fr;gap:17px;padding:24px 0}.explain h3{margin-bottom:9px}#stepbody{padding:0 22px 22px}.scene{max-width:680px;width:100%;margin:auto}}
+@media(max-width:800px){nav{height:auto;flex-wrap:wrap;justify-content:center;padding-top:6px}.links{display:flex;width:100%;justify-content:space-between;gap:0;padding:4px 0 10px;font-size:14px}.links a.active:after{bottom:-6px}.brand{justify-content:center}.brand svg{height:30px}html{scroll-padding-top:78px}#steps{top:76px}#stepbody{padding:0 15px 17px}.panel{gap:15px;padding:20px 0}.source small,.source button{font-size:12px}.explain h3{font-size:18px;gap:7px}.explain p{font-size:14px}.continue{font-size:14px;margin-top:14px}#works h2,#process h2{font-size:clamp(20px,5.9vw,31px)}}
+
+#steps button{padding-inline:0;white-space:nowrap}
+@media(max-width:1020px){#steps span{display:block;margin:0}#steps button{font-size:14px}}
+@media(max-width:700px){#steps{display:grid;grid-template-columns:repeat(3,1fr) 1.5fr;gap:0 5px;top:76px;padding:4px 0}#steps button{padding:8px 0;font-size:13px}#steps span{display:block;margin:0;font-size:11px;line-height:1.3}.panel{padding:18px 0}}
+@media(max-width:355px){#steps button{font-size:12px}#steps{gap:0 2px}}
+
+@media(max-width:500px){#process h2,#works h2{font-size:clamp(17px,5.35vw,26px);text-wrap:balance}#steps button{letter-spacing:-.03em}}
+
+.transcript,#gscript{border:1px solid var(--line);border-radius:10px;background:#f8faff;color:#15234b;line-height:1.8;text-align:left;user-select:text}
+.transcript{font-size:14px;padding:16px 18px;display:grid;gap:8px}
+.spoken{display:grid;grid-template-columns:4em 1fr}
+.spoken b{color:#244ee5;font-variant-numeric:tabular-nums}
+.board{display:block;margin-left:4em;padding:4px 10px;border-left:2px solid #a9c2ff;background:#edf3ff}
+#gphoto[hidden],#gscript[hidden]{display:none}
+#gscript{max-height:68dvh;white-space:pre-wrap;overflow:auto;overflow-wrap:anywhere;margin:12px 0;padding:20px;font-family:Consolas,'Microsoft YaHei',monospace;font-size:15px}
+
+
+@media(max-width:560px){.transcript,#gscript{padding:12px;font-size:13px}.board{margin-left:0}}
+
+.explain code{font-size:.92em;color:#2343cb;overflow-wrap:anywhere}
+
+.drawing #grips path{pointer-events:all;fill:transparent;stroke:transparent;stroke-width:40;vector-effect:non-scaling-stroke;touch-action:none;cursor:ns-resize}
+.drawing #grips path:focus-visible{outline:2px dashed #c56100;outline-offset:4px}
+figure figcaption{width:100%;flex-direction:column;gap:7px;text-align:center;color:var(--blue);font:600 14px/1.5 "Microsoft YaHei",sans-serif}
+figure figcaption>span{white-space:nowrap}
+figure #value{display:flex;justify-content:center;flex-wrap:wrap;gap:2px 18px;width:100%;font:500 14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums;color:#244497}
+figure #value span{white-space:nowrap}
+@media(max-width:520px){figure #value{font-size:13px;column-gap:12px}}
+.transcript,#gscript{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.75 Consolas,monospace;display:block;max-width:100%;margin:0;tab-size:2;user-select:text}
+
+
+
+#steps button[aria-pressed=true] span{color:var(--blue)}
+.materials{margin:0;padding:0;list-style:none;display:grid;gap:18px;font-size:16px;line-height:1.7;color:#253556}
+.materials li{display:grid;grid-template-columns:1.4em minmax(0,1fr);gap:7px}
+.materials li>span{color:var(--blue);font-weight:600;font-size:18px;line-height:1.5}
+.materials strong{font:inherit;font-weight:650;letter-spacing:normal;color:var(--ink)}
+.input-skill{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 12px;margin-top:6px;overflow-wrap:anywhere}
+.input-skill code{font:500 14px/1.55 Consolas,monospace;min-width:0}.input-skill b{font-weight:500;min-width:8em}
+.source button:only-child{margin-left:auto}
+
+@media(max-width:700px){#steps{position:static;margin-top:14px}#steps button{padding:7px 0}.materials{gap:14px;font-size:15px}.input-skill code{display:block;font-size:13px}}
+
+.paper-tabs{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:12px}
+.paper-tabs button{border-radius:7px;font-size:14px;line-height:1.6;padding:6px 13px;color:#465575}
+.paper-tabs button[aria-pressed=true]{background:#eaf0ff;color:#1747e8;font-weight:650}
+.paper-tabs button:hover{background:#f1f5ff}
+.paper-view{width:100%;display:block;background:#fff}
+.paper-view img{width:100%;height:auto;display:block}
+.paper-1 img:nth-child(2){width:85%;margin:0 auto 10px}
+.paper-2{display:grid;grid-template-columns:46% 54%;gap:0;align-items:center}
+.paper-2 img:first-child{grid-column:1/-1}.paper-2 img:nth-child(2),.paper-2 img:nth-child(3){width:88%;margin:auto}
+.paper-2 img:last-child{grid-column:2;grid-row:2/4;width:91%;margin:auto}
+.paper-3{overflow:hidden}.paper-3 img:first-child{margin-bottom:-18%}.paper-3 img:last-child{clip-path:inset(0 0 13% 0);margin-bottom:-5%}
+#gpaper{overflow:auto;max-height:72dvh;margin:12px auto}
+#gpaper .paper-view{max-width:1020px;margin:auto}
+.exercise{border:1px solid #d9e2f6;border-radius:14px;padding:clamp(18px,2vw,28px);background:#f8faff;font-size:16px;line-height:1.9;color:#172851;user-select:text}
+.exercise b{font-size:19px}.exercise p{margin:12px 0 0;color:#243654;line-height:1.85}.exercise i{font-family:Georgia,serif}
+.source{justify-content:flex-end;gap:22px}.source button{font-size:14px}.explain code{word-break:normal;overflow-wrap:anywhere}
+@media(max-width:600px){.paper-tabs{gap:2px}.paper-tabs button{padding:6px 5px;font-size:12px}.exercise{font-size:15px}.exercise b{font-size:17px}.paper-tabs{justify-content:space-between}#gpaper .paper-view{min-width:620px}}
+
+.reviewActions{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;margin:22px 0}.reviewActions button,.reviewActions a{font-size:15px;font-weight:600;color:var(--blue)}.reviewActions button{color:#fff;background:var(--blue);padding:10px 18px;border-radius:8px}
+#reviewDialog{width:min(1300px,96vw);padding:12px 18px 18px;border:none;border-radius:15px;color:var(--ink);max-height:96dvh}
+#reviewDialog::backdrop{background:#0f1b40a8}#reviewPane{display:block;width:100%;height:min(78dvh,60vw);border:0;border-radius:8px}
+@media(max-width:560px){#steps button{font-size:clamp(11px,3.3vw,14px)}#reviewPane{height:64dvh}#reviewDialog{padding:8px}.reviewActions{gap:12px}.reviewActions button,.reviewActions a{font-size:14px}}
+
+#reviewDialog{width:min(1300px,96vw,calc(139dvh - 84px))}@media(max-width:700px){#reviewDialog{width:96vw}#reviewPane{height:min(72dvh,calc(52vw + 120px))}}
+:root{--project-accent:#244fff}
+/* 作品集公共页头 */
+:root{--project-font:"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;--project-width:min(1160px,89%);scroll-padding-top:77px}
+body>header.project-head{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #e5eaf5;backdrop-filter:none;color:#111c3a;font:400 16px/1.5 var(--project-font);-webkit-font-smoothing:antialiased}
+.project-head .project-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:76px;width:var(--project-width);max-width:none;padding:0;margin:auto}
+.project-head .brand{display:inline-flex;align-items:center;gap:10px;margin:0;padding:0;white-space:nowrap;color:#111c3a;font:700 20px/1.4 var(--project-font);letter-spacing:0;text-decoration:none}
+.project-head .brand svg{width:36px;height:36px;display:block;margin:0;flex:none}
+.project-head nav.links{display:flex;position:static;align-items:center;justify-content:flex-end;gap:36px;height:100%;width:auto;padding:0;margin:0}
+.project-head nav.links a{display:flex;align-items:center;position:relative;padding:0;margin:0;height:auto;font:600 15px/24px var(--project-font);letter-spacing:0;white-space:nowrap;text-decoration:none;color:#111c3a;transition:color .16s}
+.project-head nav.links a:is(.on,.active,:hover),.project-head .brand:hover{color:var(--project-accent)}
+.project-head nav.links a:is(.on,.active)::after{content:"";position:absolute;left:calc(50% - 9px);bottom:-10px;height:3px;width:18px;background:currentColor;border-radius:3px}
+main .hero.wrap{width:var(--project-width);margin-inline:auto}
+main .hero .kicker{display:flex;align-items:center;gap:11px;margin:0;padding:0;letter-spacing:1px;font:600 14px/1.6 var(--project-font);color:var(--project-accent)}
+main .hero .kicker i{display:block;background:currentColor;width:24px;height:3px;border-radius:0;margin:0}
+main .hero .kicker span{color:currentColor;opacity:.5;margin:0;padding:0}
+main .hero h1{font:800 clamp(36px,5.05vw,74px)/1.18 var(--project-font);color:#111c3a;letter-spacing:-.044em;-webkit-text-stroke:0;margin:19px 0 21px}
+main .hero h1 em{color:var(--project-accent);font:inherit;letter-spacing:inherit}
+main .hero .intro p,main .hero .copy p{font:400 clamp(15px,1.25vw,18px)/1.9 var(--project-font);color:#52617c;letter-spacing:0}
+@media(max-width:800px){
+ :root{--project-width:90%;scroll-padding-top:89px}
+ .project-head .project-bar{height:88px;flex-direction:column;justify-content:center;gap:5px}
+ .project-head .brand{font-size:18px;gap:8px}
+ .project-head .brand svg{width:30px;height:30px}
+ .project-head nav.links{height:33px;width:min(100%,440px);justify-content:space-between;gap:0}
+ .project-head nav.links a{font-size:clamp(12px,3.6vw,14px);line-height:22px}
+ .project-head nav.links a:is(.on,.active)::after{bottom:-5px}
+ main .hero .kicker{font-size:12px;gap:8px}
+ main .hero h1{font-size:clamp(30px,10.6vw,56px);margin:14px 0 16px}
+}
+@media(min-width:701px) and (max-width:800px){main .hero h1{font-size:5.1vw}#steps{top:88px}}
+
+.materials button.bank-link{font:inherit;font-weight:700;background:transparent;border:0;border-bottom:1px solid currentColor;padding:0;cursor:pointer;color:#254cff;line-height:1.5}
+.materials button.bank-link:hover{color:#142fae}
+
+.explain p strong{font:inherit;font-weight:700;color:#14254a}
+</style>
+<body id="top">
+<header class="project-head"><div class="project-bar"><a href="#top" class="brand" aria-label="教学视频，返回顶部"><svg width="38" height="38" viewBox="0 0 40 40"><path fill="#95acff" d="M1 28 19 18 38 28 19 38Z"/><path fill="#5579ff" d="M1 21 19 11 38 21 19 31Z"/><path fill="#244bff" d="M1 14 19 4 38 14 19 24Z"/><path fill="white" d="M16 10 26 14 16 18Z"/></svg>教学视频</a><nav class="links" aria-label="项目导航"><a href="#top" class="active">项目概览</a><a href="#case">样片体验</a><a href="#process">制作流程</a><a href="#works">成果目录</a></nav></div></header>
+<main>
+<section class="hero wrap">
+<div class="intro"><div class="kicker"><i></i> 数学教研实习 <span>/</span> 教学视频制作</div>
+<h1>高中数学<br><em>互动</em>教学视频</h1>
+</div>
+<figure><svg class="drawing" viewBox="0 0 640 425" role="group" aria-label="等底面积、等高的圆锥和正四棱锥，在同一高度都有面积相等的橙色截面">
+<defs>
+<linearGradient id="cone"><stop stop-color="#bcd6ff"/><stop offset=".21" stop-color="#7fa4ff"/><stop offset=".58" stop-color="#4169ff"/><stop offset=".88" stop-color="#2144ed"/><stop offset="1" stop-color="#112fc1"/></linearGradient>
+<linearGradient id="light" x2=".8" y2=".75"><stop stop-color="#d1e4ff"/><stop offset="1" stop-color="#4b78ff"/></linearGradient>
+<linearGradient id="dark" x2=".85" y2=".9"><stop stop-color="#5e86ff"/><stop offset="1" stop-color="#1733d8"/></linearGradient>
+<linearGradient id="gold"><stop stop-color="#ffe7aa"/><stop offset=".6" stop-color="#ffbf46"/><stop offset="1" stop-color="#ff9629"/></linearGradient>
+<filter id="blur" x="-40%" y="-200%" width="180%" height="500%"><feGaussianBlur stdDeviation="13"/></filter>
+<pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#8da1e0" opacity=".44"/></pattern>
+<radialGradient id="fade"><stop offset=".52" stop-color="white"/><stop offset="1" stop-color="black"/></radialGradient><mask id="mask"><ellipse cx="320" cy="217" rx="355" ry="252" fill="url(#fade)"/></mask>
+</defs>
+<path d="M0 0H640V425H0Z" fill="url(#dots)" mask="url(#mask)"/>
+<g stroke="#a9bcff" stroke-width=".8" opacity=".58" id="grid"></g>
+<g fill="#2145e0" opacity=".26" filter="url(#blur)"><ellipse cx="191" cy="338" rx="117" ry="24"/><ellipse cx="465" cy="340" rx="120" ry="24"/></g>
+<g id="geometry"></g><g id="grips"><path id="circleGrip" role="slider" tabindex="0" aria-label="圆锥截面" aria-valuemin="12" aria-valuemax="94" aria-orientation="vertical"/><path id="squareGrip" role="slider" tabindex="0" aria-label="四棱锥截面" aria-valuemin="12" aria-valuemax="94" aria-orientation="vertical"/></g>
+<g font-family="Georgia,serif" font-style="italic" fill="#153cc9"><text x="28" y="193" font-size="24">H</text>
+<text x="184" y="394" font-size="22">S</text><text x="453" y="394" font-size="22">S</text>
+<text x="315" y="43" font-size="27" text-anchor="middle">S₁ = S₂</text></g>
+<g stroke="#375dea" fill="none"><path d="M57 72H45m6 0V326m-6 0h12M185 72H51M51 326H77" stroke-dasharray="4 4"/><path d="M45 72h12m-12 254h12"/></g>
+</svg>
+<figcaption><span>上下拖动任一橙色截面</span><output id="value"><span id="cutHeight"></span><span id="cutArea"></span></output></figcaption>
+</figure></section>
+<section id="case" class="wrap block"><div class="eyebrow">01　 /　 LESSON DEMO</div><h2>样片体验：祖暅原理求体积</h2>
+<div class="sample-player">
+<div id="player"><video id="movie" playsinline preload="none" poster="./01-media/01-frame.jpg" src="./01-media/02-lesson.webm"></video><button id="cover" aria-label="播放完整视频"><b>▶</b></button><div id="quiz" hidden>
+<small id="qnum"></small><h3 id="prompt"></h3><div id="answers"></div><p id="feedback" role="status"></p><button id="resume" hidden>继续听讲 →</button></div></div>
+<div class="bar"><button id="toggle" aria-label="播放或暂停">▶</button><output id="time">00:00</output><input aria-label="样片进度" id="seek" type="range" min="0" max="1086.56" step="0.1" value="0"><span id="duration">18:07</span><button id="mute" aria-label="静音">声音开</button><button id="zoom" aria-label="放大样片"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button></div>
+</div>
+</section>
+<section id="process" class="band"><div class="wrap block"><div class="eyebrow">02　 /　 PRODUCTION</div><h2>制作流程：<wbr>从题型清单到一节互动课</h2>
+<div id="steps" role="group" aria-label="制作流程四个环节"></div><div id="stepbody" aria-live="polite"></div>
+</div></section>
+<section id="works" class="wrap block"><div class="eyebrow">03　 /　 COLLECTION</div><h2>成果目录：<wbr>高中数学互动视频合集</h2>
+<div class="stats">
+<div><strong>86</strong> 集<small>配音成片</small></div>
+<div><strong>9</strong> 小时 <strong>15</strong> 分<small>累计时长</small></div>
+<div><strong>260</strong> 道<small>定帧互动题</small></div>
+<div><strong>14</strong> 章<small>覆盖教材章节</small></div>
+</div>
+
+
+<div id="books" aria-label="按册次筛选"></div><div class="filters"><input type="search" id="search" placeholder="搜索集号、课名或章节" aria-label="搜索课程"></div>
+<div id="rows"></div>
+</section>
+</main>
+<style>
+footer.project-foot{display:block;width:100%;margin:0;padding:0;background:#fff;border:0;border-top:1px solid #e2e7ef;color:#15223b;font:400 14px/1.5 "Segoe UI","Microsoft YaHei","PingFang SC",sans-serif}
+.project-foot .foot-inner{box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1160px;width:89%;margin:0 auto;padding:22px 0}
+.project-foot .foot-inner b{font:inherit;font-weight:650;color:inherit;letter-spacing:normal}
+.project-foot .foot-inner a{display:inline-flex;align-items:center;gap:8px;padding:6px 0;color:#435372;text-decoration:none;font:inherit;font-weight:500}
+.project-foot .foot-inner a:hover,.project-foot .foot-inner a:focus-visible{color:#214acc;text-decoration:underline;text-underline-offset:4px}
+.project-foot .foot-inner svg{display:block;width:16px;height:16px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:800px){.project-foot .foot-inner{width:90%;padding:16px 0}}
+</style>
+<footer class="project-foot"><div class="foot-inner"><b>教学视频</b><a href="#top">返回顶部<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V3m-6 6 6-6 6 6"/></svg></a></div></footer>
+<dialog id="reviewDialog" aria-label="审片预览"><div class="ghead"><b>祖暅原理求体积 · 审片预览</b><button aria-label="关闭审片预览" onclick="this.closest('dialog').close()">×</button></div><iframe title="可分享审片文件" id="reviewPane" allowfullscreen></iframe></dialog>
+<dialog id="gallery"  aria-label="流程图片预览"><div class="ghead"><span id="gname"></span><button aria-label="关闭大图" onclick="$('gallery').close()">×</button></div><div id="gpaper" hidden></div><img id="gphoto" alt=""><pre id="gscript" aria-label="原课制作代码" tabindex="0" hidden>scenario = {&quot;goal&quot;: &quot;锥体、球的体积公式从哪来&quot;, &quot;beats&quot;: [
+    {&quot;say&quot;: &quot;先看两个熟悉的几何体：锥体和球。&quot;,
+     &quot;do&quot;: [body(&quot;kc&quot;, &quot;锥体&quot;, id=&quot;kc0&quot;), body(&quot;sph&quot;, &quot;球&quot;)]},
+    {&quot;say&quot;: r&quot;它们的体积公式我们都背[bei4]过：锥体是 $\dfrac13Sh$，球是 $\dfrac43\pi R^3$。&quot;,
+     &quot;speak&quot;: &quot;它们的体积公式我们都背[bei4]过：锥体是三分之一 S h，球是三分之四 π R 的三次方。&quot;,
+     &quot;do&quot;: [{&quot;write&quot;: r&quot;$V_{锥}=\dfrac13Sh$ ？　　$V_{球}=\dfrac43\pi R^3$ ？&quot;, &quot;poses&quot;: [&quot;cone&quot;, &quot;ball&quot;]}]},
+    {&quot;say&quot;: r&quot;可这两个公式是怎么来的？锥体为什么偏偏是 $\dfrac13$？&quot;, &quot;speak&quot;: &quot;可这两个公式是怎么来的？锥体为什么偏偏是三分之一？&quot;, &quot;pause&quot;: 2},
+    {&quot;say&quot;: &quot;锥体和球每一层大小都在变，没法直接用底面积乘高。&quot;, &quot;nofig&quot;: &quot;对比说明，下一段配图&quot;},
+    {&quot;say&quot;: &quot;古人想了个办法：拿一个体积已经知道的几何体，和它比一比。比的依据，就是今天的主角：祖暅原理。&quot;,
+     &quot;do&quot;: [{&quot;write&quot;: r&quot;工具：**祖暅原理**&quot;}]},
+    {&quot;say&quot;: &quot;祖暅当[dang1]年用的是一个更巧的几何体，叫牟合方盖。后面的例题，我们就沿着他的思路算一遍。&quot;},
+    {&quot;say&quot;: &quot;我们先把祖暅原理讲清楚，再用它证明这两个公式：先证锥体，再证球。&quot;,
+     &quot;do&quot;: [{&quot;write&quot;: r&quot;路线：祖暅原理 $\to$ 证锥体体积 $\to$ 证球的体积&quot;}]},</pre><div class="gfoot"><button onclick="browse(-1)" aria-label="上一张">←</button><span id="gcaption"></span><button onclick="browse(1)" aria-label="下一张">→</button></div></dialog>
+
+<script>const library=[[83, "元素同集合的关系", "必修第一册", "第一章 集合与常用逻辑用语", 309, 3], [84, "有限集合与无限集合", "必修第一册", "第一章 集合与常用逻辑用语", 296, 3], [85, "集合表示列举法", "必修第一册", "第一章 集合与常用逻辑用语", 297, 3], [86, "集合表示图示法", "必修第一册", "第一章 集合与常用逻辑用语", 290, 3], [87, "集合求参：一元二次型不等式", "必修第一册", "第一章 集合与常用逻辑用语", 300, 3], [88, "集合综合创新题", "必修第一册", "第一章 集合与常用逻辑用语", 308, 3], [89, "命题的真假", "必修第一册", "第一章 集合与常用逻辑用语", 287, 3], [90, "存在量词和存在性命题", "必修第一册", "第一章 集合与常用逻辑用语", 298, 3], [91, "全称量词与全称命题", "必修第一册", "第一章 集合与常用逻辑用语", 296, 3], [92, "求命题的充分、必要条件", "必修第一册", "第一章 集合与常用逻辑用语", 293, 3], [93, "原命题、逆命题、否命题、逆否命题", "必修第一册", "第一章 集合与常用逻辑用语", 299, 3], [94, "复合命题真假求参数范围【拔高】", "必修第一册", "第一章 集合与常用逻辑用语", 299, 3], [95, "常用逻辑词语综合【拔高】", "必修第一册", "第一章 集合与常用逻辑用语", 305, 3], [96, "常用逻辑词语综合【超越】", "必修第一册", "第一章 集合与常用逻辑用语", 327, 3], [97, "一元二次方程的解集", "必修第一册", "第二章 一元二次函数、方程和不等式", 290, 3], [98, "不等式的加法性质", "必修第一册", "第二章 一元二次函数、方程和不等式", 295, 3], [99, "不等式的乘法性质", "必修第一册", "第二章 一元二次函数、方程和不等式", 294, 3], [100, "直接作差比大小", "必修第一册", "第二章 一元二次函数、方程和不等式", 278, 3], [101, "一元二次不等式恒成立与存在性", "必修第一册", "第二章 一元二次函数、方程和不等式", 299, 3], [102, "绝对值不等式的解集", "必修第一册", "第二章 一元二次函数、方程和不等式", 299, 3], [77, "函数创新题【拔高】", "必修第一册", "第三章 函数的概念与性质", 342, 3], [78, "函数创新题【超越】", "必修第一册", "第三章 函数的概念与性质", 402, 3], [103, "解析式法", "必修第一册", "第三章 函数的概念与性质", 293, 3], [104, "数学建模", "必修第一册", "第三章 函数的概念与性质", 326, 3], [105, "二次函数综合考察", "必修第一册", "第三章 函数的概念与性质", 366, 3], [106, "函数图象的灵活运用【超越】", "必修第一册", "第三章 函数的概念与性质", 396, 3], [107, "新定义问题【超越】", "必修第一册", "第三章 函数的概念与性质", 418, 3], [70, "由零点个数求参数【拔高】", "必修第一册", "第四章 指数函数与对数函数", 346, 3], [71, "函数零点问题的综合考察【超越】", "必修第一册", "第四章 指数函数与对数函数", 346, 3], [72, "恒成立问题【进阶】", "必修第一册", "第四章 指数函数与对数函数", 312, 3], [73, "恒成立问题【拔高】", "必修第一册", "第四章 指数函数与对数函数", 324, 3], [74, "存在性问题【进阶】", "必修第一册", "第四章 指数函数与对数函数", 308, 3], [75, "存在性问题【拔高】", "必修第一册", "第四章 指数函数与对数函数", 398, 3], [76, "恒成立与存在性综合【超越】", "必修第一册", "第四章 指数函数与对数函数", 360, 3], [68, "诱导公式的应用【基础】", "必修第一册", "第五章 三角函数", 323, 3], [69, "三角函数综合—条件选择【拔高】", "必修第一册", "第五章 三角函数", 367, 3], [65, "三角形面积问题【基础2】", "必修第二册", "第六章 平面向量及其应用", 327, 3], [82, "直线上向量的坐标", "必修第二册", "第六章 平面向量及其应用", 299, 3], [25, "祖暅原理求体积", "必修第二册", "第八章 立体几何初步", 1087, 8], [66, "共面与异面直线", "必修第二册", "第八章 立体几何初步", 369, 3], [67, "线线夹角", "必修第二册", "第八章 立体几何初步", 318, 3], [54, "分层抽样", "必修第二册", "第九章 统计", 399, 3], [79, "柱形图、折线图、扇形图", "必修第二册", "第九章 统计", 313, 3], [53, "事件之间的关系与运算", "必修第二册", "第十章 概率", 367, 3], [80, "概率求解问题【拔高】", "必修第二册", "第十章 概率", 310, 3], [81, "概率问题与方案选择", "必修第二册", "第十章 概率", 329, 3], [22, "空间距离最值", "选择性必修第一册", "第一章 空间向量与立体几何", 543, 4], [23, "空间距离存在性", "选择性必修第一册", "第一章 空间向量与立体几何", 607, 3], [24, "动点距离综合", "选择性必修第一册", "第一章 空间向量与立体几何", 713, 6], [26, "直线的斜截式方程", "选择性必修第一册", "第二章 直线和圆的方程", 445, 2], [27, "直线的两点式方程", "选择性必修第一册", "第二章 直线和圆的方程", 441, 3], [28, "直线的一般方程", "选择性必修第一册", "第二章 直线和圆的方程", 488, 3], [29, "点到圆上点的距离问题", "选择性必修第一册", "第二章 直线和圆的方程", 450, 2], [30, "直线与圆的综合考察", "选择性必修第一册", "第二章 直线和圆的方程", 445, 3], [31, "直线与圆中的新定义问题", "选择性必修第一册", "第二章 直线和圆的方程", 493, 3], [32, "待定系数法求曲线方程", "选择性必修第一册", "第三章 圆锥曲线的方程", 414, 2], [33, "定义法求曲线方程", "选择性必修第一册", "第三章 圆锥曲线的方程", 387, 2], [34, "参数法求曲线方程", "选择性必修第一册", "第三章 圆锥曲线的方程", 400, 2], [35, "给定条件求双曲线标准方程", "选择性必修第一册", "第三章 圆锥曲线的方程", 485, 2], [36, "双曲线的离心率【基础】", "选择性必修第一册", "第三章 圆锥曲线的方程", 433, 2], [37, "双曲线中的最值与取值范围", "选择性必修第一册", "第三章 圆锥曲线的方程", 563, 3], [38, "抛物线的标准方程【进阶】", "选择性必修第一册", "第三章 圆锥曲线的方程", 387, 2], [39, "椭圆的切点弦方程", "选择性必修第一册", "第三章 圆锥曲线的方程", 591, 4], [40, "动圆圆心的轨迹问题—圆锥曲线", "选择性必修第一册", "第三章 圆锥曲线的方程", 558, 3], [41, "椭圆中的共线问题", "选择性必修第一册", "第三章 圆锥曲线的方程", 471, 3], [42, "双曲线中的共线问题", "选择性必修第一册", "第三章 圆锥曲线的方程", 479, 3], [43, "双曲线中的定值问题", "选择性必修第一册", "第三章 圆锥曲线的方程", 505, 4], [44, "抛物线中的定值问题", "选择性必修第一册", "第三章 圆锥曲线的方程", 403, 3], [45, "双曲线中的动直线过定点问题", "选择性必修第一册", "第三章 圆锥曲线的方程", 433, 3], [46, "双曲线中的动圆过定点问题", "选择性必修第一册", "第三章 圆锥曲线的方程", 421, 3], [47, "圆锥曲线中的多点共圆问题", "选择性必修第一册", "第三章 圆锥曲线的方程", 472, 3], [48, "双曲线中的存在性问题", "选择性必修第一册", "第三章 圆锥曲线的方程", 431, 3], [49, "抛物线中的存在性问题", "选择性必修第一册", "第三章 圆锥曲线的方程", 340, 2], [50, "双曲线中的最值问题", "选择性必修第一册", "第三章 圆锥曲线的方程", 420, 3], [51, "抛物线中的最值问题", "选择性必修第一册", "第三章 圆锥曲线的方程", 416, 3], [52, "圆锥曲线中的对称性问题", "选择性必修第一册", "第三章 圆锥曲线的方程", 425, 3], [55, "等差数列前n项积的单调性", "选择性必修第二册", "第四章 数列", 341, 3], [56, "等比数列前n项和的单调性", "选择性必修第二册", "第四章 数列", 338, 3], [57, "等比数列前n项积的单调性", "选择性必修第二册", "第四章 数列", 320, 3], [58, "奇偶项分类讨论求通项公式", "选择性必修第二册", "第四章 数列", 383, 3], [59, "裂项相消法（二）", "选择性必修第二册", "第四章 数列", 336, 3], [60, "数列创新问题（新定义）", "选择性必修第二册", "第四章 数列", 369, 3], [61, "求具体函数的最值", "选择性必修第二册", "第五章 一元函数的导数及其应用", 355, 3], [62, "导数构造法—移项构造", "选择性必修第二册", "第五章 一元函数的导数及其应用", 346, 3], [63, "导数与不等式恒成立问题", "选择性必修第二册", "第五章 一元函数的导数及其应用", 354, 3], [64, "任意x，f(x)>g(x)", "选择性必修第二册", "第五章 一元函数的导数及其应用", 406, 3]];const tools=null;
+const $=s=>document.getElementById(s),all=s=>[...document.querySelectorAll(s)];
+const path=(d,color,attr='')=>'<path d="'+d+'" fill="'+color+'" '+attr+'/>';
+const line=(d,color='#2a51cb',w=1,more='')=>path(d,'none','stroke="'+color+'" stroke-width="'+w+'" '+more);
+for(let i=-8;i<9;i++)for(let k of [-1,1])$('grid').innerHTML+=line('M'+(300+i*54)+' 221l'+k*355+' 177','#bfcdfb',.9);
+$('grid').setAttribute('mask','url(#mask)');
+let fraction=.60;
+function draw(){
+let t=fraction, g='',y=72+254*t;
+let square=(f,j)=>[[-52,-37],[129,-15],[52,37],[-129,15]].map(([a,b])=>[456+f*a,j+f*b]);
+let oval=(f,j)=>'M'+(190-111*f)+' '+j+'a'+111*f+' '+32*f+' 0 1 0 '+222*f+' 0a'+111*f+' '+32*f+' 0 1 0 '+(-222*f)+' 0Z';
+let face=(a,b,c,d)=>'M'+[a,b,c,d].join('L')+'Z',ring=(f,j)=>'M'+square(f,j).join('L')+'Z';
+let dash='stroke-dasharray="5 5"';
+g+=path(oval(1,326),'#163cdb')+path(ring(1,326),'#173bc7');
+g+=path('M190 72L79 326A111 32 0 0 0 301 326Z','url(#cone)','opacity=".92"');
+let p=square(1,326),a=[456,72];
+g+=path(face(a,p[1],p[2],a),'url(#dark)')+path(face(a,p[2],p[3],a),'url(#light)');
+for(let i=1;i<=15;i++){let f=i/15,j=72+254*f,r=111*f,q=square(f,j);
+g+=line('M'+(190-r)+' '+j+'a'+r+' '+32*f+' 0 0 0 '+(r*2)+' 0M'+q[1]+'L'+q[2]+'L'+q[3],'#e0edff',1.4,'opacity=".68"')}
+g+=line('M190 72V326M456 72V326M456 72L'+p[0]+'L'+p[1]+'M'+p[0]+'L'+p[3],'#193eb2',1,dash);
+g+=path('M36 '+(y+25)+'l86 -57h484l-79 57Z','#ffd276','opacity=".17" stroke="#d68d14" stroke-width="1.3"')+line('M36 '+y+'H603','#ec911f',1.3,dash);
+for(let i=6;i>=0;i--){g+=path(oval(t,y+i),i?'#ef790d':'url(#gold)')+path(ring(t,y+i),i?'#ee770c':'url(#gold)')}
+g+=line(oval(t,y),'#fff4d9',1.4)+line(ring(t,y),'#fff4d9',1.4);
+g+=line('M190 72V'+y+'M456 72V'+y,'#132e92',1.5,dash);
+for(let x of [190,456])g+='<circle cx="'+x+'" cy="72" r="3.5" fill="#183ac3"/><circle cx="'+x+'" cy="'+y+'" r="3.8" fill="#b94107" stroke="white"/>';
+g+=line('M280 72h14m-7 0V'+y+'m-7 0h14','#102e9e',1.5)+line('M190 72H280','#6989fa',1,dash)+'<text x="298" y="'+((72+y)/2+6)+'" fill="#1439c5" font-family="Georgia" font-size="25" font-style="italic">x</text>';
+$('geometry').innerHTML=g;
+$('circleGrip').setAttribute('d',oval(t,y));$('squareGrip').setAttribute('d',ring(t,y));
+for(let el of $('grips').children){el.setAttribute('aria-valuenow',Math.round(100*t));el.setAttribute('aria-valuetext',Math.round(100*t)+'%')};$('cutHeight').textContent='x = '+t.toFixed(2)+' H';$('cutArea').textContent='S₁ = S₂ ≈ '+(t*t).toFixed(3).replace(/0$/,'')+' S'}
+function moveLevel(value){fraction=Math.max(.12,Math.min(.94,value));draw()}
+for(const el of $('grips').children){
+ const sy=e=>new DOMPoint(e.clientX,e.clientY).matrixTransform(el.ownerSVGElement.getScreenCTM().inverse()).y;
+ let dy;
+ el.onpointerdown=e=>{if(!e.isPrimary)return;dy=sy(e)-fraction*254;el.setPointerCapture(e.pointerId);e.preventDefault()};
+ el.onpointermove=e=>{if(el.hasPointerCapture(e.pointerId))moveLevel((sy(e)-dy)/254)};
+ el.onkeydown=e=>{const val={ArrowDown:fraction+.02,ArrowUp:fraction-.02,Home:.12,End:.94}[e.key];if(val!=null){e.preventDefault();moveLevel(val)}};
+}
+draw();
+const movie=$('movie'),quiz=$('quiz'),questions=[
+  {
+    "cut": 107.49,
+    "post": 111.49,
+    "prompt": "只知底面、中截面面积相等，体积一定相等吗？",
+    "options": [
+      "A　一定相等",
+      "B　不一定"
+    ],
+    "correct": 1,
+    "feedback": [
+      "只比了两个高度，其他高度的截面可能不相等。",
+      "答对了！"
+    ]
+  },
+  {
+    "cut": 187.59,
+    "post": 191.59,
+    "prompt": "截面面积比底面面积等于多少？",
+    "options": [
+      "A　x/H",
+      "B　(x/H)²"
+    ],
+    "correct": 1,
+    "feedback": [
+      "x/H 是长度之比；面积是长度乘长度，要平方。",
+      "答对了！"
+    ]
+  },
+  {
+    "cut": 321.97,
+    "post": 325.97,
+    "prompt": "每块是三棱柱体积的几分之几？",
+    "options": [
+      "A　1/2",
+      "B　1/3"
+    ],
+    "correct": 1,
+    "feedback": [
+      "一共切成了三块，不是两块。",
+      "答对了！"
+    ]
+  },
+  {
+    "cut": 474.035,
+    "post": 478.035,
+    "prompt": "π h² 对应哪个几何体的截面？",
+    "options": [
+      "A　圆柱",
+      "B　倒立的圆锥"
+    ],
+    "correct": 1,
+    "feedback": [
+      "圆柱的截面不随高度变，是常数 π R²。",
+      "答对了！"
+    ]
+  },
+  {
+    "cut": 669.56,
+    "post": 673.56,
+    "prompt": "对角面切前后放的圆柱，切出的线会怎样？",
+    "options": [
+      "A　和刚才那条完全重合",
+      "B　和刚才那条不一样"
+    ],
+    "correct": 0,
+    "feedback": [
+      "答对了！",
+      "两个圆柱关于对角面对称，镜面上的点照镜子不动，切出的只能是同一条线。"
+    ]
+  },
+  {
+    "cut": 806.7,
+    "post": 810.7,
+    "prompt": "S₁:S₂ 随 h 变化吗？",
+    "options": [
+      "A　随 h 变化",
+      "B　不变，恒为 π:4"
+    ],
+    "correct": 1,
+    "feedback": [
+      "两个面积都含因式 4−h²，一比就约掉了。",
+      "答对了！"
+    ]
+  },
+  {
+    "cut": 895.825,
+    "post": 899.825,
+    "prompt": "h² 是哪个几何体的截面？",
+    "options": [
+      "A　倒立的四棱锥",
+      "B　正四棱柱",
+      "C　圆锥"
+    ],
+    "correct": 0,
+    "feedback": [
+      "答对了！",
+      "四棱柱的截面不随高度变。",
+      "圆锥的截面是圆，面积带 π。"
+    ]
+  },
+  {
+    "cut": 1042.615,
+    "post": 1047.615,
+    "prompt": "V≈9/16·d³ 比准确值偏大还是偏小？",
+    "options": [
+      "A　偏大",
+      "B　偏小"
+    ],
+    "correct": 0,
+    "feedback": [
+      "答对了！",
+      "准确值是 π/6·d³≈0.52d³，比 9/16≈0.56 小。"
+    ]
+  }
+];
+let current=-1,next=0;
+const mm=t=>[Math.floor(t/60),Math.floor(t%60)].map(v=>String(v).padStart(2,'0')).join(':');
+function view(){if(!document.body.classList.contains('large'))$('player').scrollIntoView({block:'center',behavior:'instant'})}
+function start(){movie.play().catch(()=>{if(quiz.hidden)$('cover').hidden=false})}
+function metadata(){if(Number.isFinite(movie.duration)&&movie.duration>0){$('seek').max=movie.duration;$('duration').textContent=mm(Math.round(movie.duration))}}
+movie.onloadedmetadata=movie.ondurationchange=metadata;metadata();
+function ask(index){
+ current=index;let q=questions[index];movie.pause();$('cover').hidden=true;quiz.hidden=false;
+ $('qnum').textContent='定帧互动　'+(index+1)+' / '+questions.length;
+ $('prompt').textContent=q.prompt;$('feedback').textContent='';$('resume').hidden=true;
+ $('answers').replaceChildren(...q.options.map((label,i)=>{
+ let choice=document.createElement('button');choice.textContent=label;
+ choice.onclick=()=>{let ok=i===q.correct;for(let b of $('answers').children)b.className='';choice.className=ok?'correct':'wrong';$('feedback').textContent=q.feedback[i];$('resume').hidden=!ok};
+ return choice}));
+}
+function position(){
+ let t=movie.currentTime;$('time').textContent=mm(movie.ended?Math.round(t):t);$('seek').value=t;
+ if(!quiz.hidden||movie.seeking||movie.ended)return;
+ if(next<questions.length&&t>=questions[next].cut){let q=questions[next];if(t<q.post)ask(next);else next=questions.filter(q=>q.post<=t).length}
+}
+function seekTo(t){
+ quiz.hidden=true;current=-1;next=questions.filter(q=>q.post<=t).length;
+ movie.currentTime=t;$('time').textContent=mm(t);$('cover').hidden=!movie.paused;
+ $('cover').firstChild.textContent='▶';
+}
+function playDemo(){view();seekTo(0);start()}
+function toggle(){if(!quiz.hidden)return;if(movie.ended)return playDemo();movie.paused?start():movie.pause()}
+movie.onplay=()=>{all('#process audio').forEach(a=>a.pause());$('cover').hidden=true;$('toggle').textContent='Ⅱ';if(!quiz.hidden)movie.pause()};
+movie.onpause=()=>{$('toggle').textContent='▶'};
+movie.ontimeupdate=movie.onseeked=position;
+movie.onended=()=>{$('cover').hidden=false;$('cover').firstChild.textContent='↻';$('toggle').textContent='↻';position()};
+$('seek').oninput=e=>seekTo(+e.target.value);
+$('cover').onclick=$('toggle').onclick=movie.onclick=toggle;
+$('mute').onclick=()=>{movie.muted=!movie.muted;$('mute').textContent=movie.muted?'已静音':'声音开';$('mute').setAttribute('aria-label',movie.muted?'取消静音':'静音')};
+$('zoom').onclick=()=>{let b=document.body.classList.toggle('large');$('zoom').setAttribute('aria-label',b?'缩小样片':'放大样片');if(!b)view()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('large'))$('zoom').click()});
+$('resume').onclick=()=>{if(current<0||$('resume').hidden)return;let q=questions[current];next=current+1;current=-1;quiz.hidden=true;movie.currentTime=q.post-.12;start()};
+const pictures={"11": "./01-media/03-frame.png", "12": "./01-media/04-frame.png", "16": "./01-media/05-frame.jpg", "17": "./01-media/06-frame.jpg", "18": "./01-media/07-frame.png", "22": "./01-media/08-frame.jpg", "23": "./01-media/09-frame.png", "27": "./01-media/10-frame.png", "30": "./01-media/11-frame.png", "31": "./01-media/12-frame.png", "32": "./01-media/13-frame.png", "33": "./01-media/14-frame.png", "34": "./01-media/15-frame.png", "35": "./01-media/16-frame.png", "36": "./01-media/17-frame.png", "37": "./01-media/18-frame.png", "38": "./01-media/19-frame.jpg", "39": "./01-media/20-frame.png", "40": "./01-media/21-frame.png", "6": "./01-media/22-frame.jpg"};
+const labels=['输入环节','备课选题','实现与审片','配音与上线'];
+// 根据制作记录整理选题对比及流程图。
+function diagram(title,sub,body){
+const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="530" viewBox="0 0 1000 530" font-family="Segoe UI,Microsoft YaHei,sans-serif"><rect width="1000" height="530" fill="#f3f6ff"/><text x="49" y="68" font-size="34" fill="#15234b" font-weight="bold">${title}</text><text x="950" text-anchor="end" y="65" font-size="21" fill="#3559cb">${sub}</text>${body}</svg>`;
+return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)}
+function listing(rows){return rows.map(([tag,head,detail],i)=>`<g transform="translate(44 ${100+i*136})"><rect width="912" height="118" rx="13" fill="white" stroke="#dae2f6"/><rect x="18" y="31" width="157" height="56" rx="9" fill="${i===2?'#e3edff':'#f1f4fb'}"/><text x="96" y="68" text-anchor="middle" fill="#274dc0" font-size="24" font-weight="600">${tag}</text><text x="205" y="47" fill="#15234b" font-size="27" font-weight="600">${head}</text><text x="205" y="87" fill="#4a5b7a" font-size="23">${detail}</text></g>`).join('')}
+pictures[21]=diagram('两种考法，缺了哪一步？','',listing([
+['房山 · 第 10 题','由三视图识别几何体，求截面面积','读三视图超出本节的已学范围。'],
+['海淀 · 第 10 题','判断牟合方盖截面面积随高度变化的图象','保留求截面的思路，作为自编题的第一问。'],
+['补充设问','能否找一个熟悉的几何体，逐层比较？','第二问引入等积构造，从截面面积推到体积。']]));
+
+const walkthrough=[
+[
+[12,'缺少视频的题型清单','选题前需要准备什么？',null,null,'inputs']
+],[
+[21,"三份原卷与筛选对比","从本地题库筛选例题","这节课要让学生用祖暅原理求体积。AI 借助技能「<code>edu-math-video</code>」，<strong>用“祖暅、牟合方盖、刘徽、截面面积”检索本地题库</strong>，再对照学习目标和已学知识筛选。三份试卷中有两道不同的题。","房山题要求读三视图，超出了这节课的已学范围。海淀和陈经纶考的是同一道题，学生只需判断截面积随高度变化的图象。<strong>这道题适合练习求截面积，但还缺少从截面积推到体积的一步。</strong>"],
+[1,"牟合方盖与球的体积","把原题改成两问，完整求解并验算","AI 先对照学习目标，找出原题没考到的那一步。想看学生的推理，就<strong>把选择改为推导</strong>，让学生写出依据。推理跨度大，就<strong>把中间结果单独设问</strong>。原题只考到一半，就<strong>追加一问</strong>，让学生用上刚得到的结论。","AI 保留海淀题中牟合方盖的构型，结合人教 B 版必修第四册第 87 页的拓展阅读，第一问让学生计算球与方盖的截面积。两者分别为 π(4−h²) 和 4(4−h²)，面积比恒为 π∶4。由祖暅原理的比例形式，体积比也是 π∶4。",null,"<strong>知道了体积比，求球的体积还缺什么？</strong>还缺方盖的体积。第二问让学生取八分之一方盖，它的截面积是 4−h²。从棱长为 2 的正方体中挖去倒四棱锥，每层恰好也剩下 4−h²。由祖暅原理，八分之一方盖的体积为 8−8/3＝16/3。AI 验算得到整个方盖的体积为 128/3，球的体积为 32π/3。"],
+[6,"半球与挖去倒圆锥的圆柱 · 方法演示","从例题解法中提炼方法，写成逐步追问","例题解完后，AI 从“为什么能想到挖去一个倒四棱锥”往回推。线索就在 4−h² 里。把具体数字和图形拿掉，就能提炼出通法。<strong>先算任意高度的截面积，再把式子拆成两项，分别找出对应的几何体。</strong>","备课时先从例题提炼方法，讲课时则先用更熟悉的半球示范。半球半径为 R，从底面量起，在任意高度 h 处，由勾股定理得截面积 π(R²−h²)＝πR²−πh²。πR² 是圆柱的截面积，讲稿顺势追问<strong>“那 πh² 对应哪个几何体的截面？”</strong>",null,"πh² 是半径为 h 的圆的面积，半径得从 0 起随高度等量增加。于是取底面半径和高均为 R 的圆柱，挖去一个倒圆锥，锥顶在下底面圆心，锥底与上底面重合。由相似三角形，截面半径 r 满足 r/R＝h/R，即 r＝h。<strong>剩下的圆环面积恰好是 πR²−πh²</strong>，在任意高度都与半球的截面积相等。由祖暅原理，两者等体积。"],
+[18,"第 7 道互动题 · 脚本预览","在给出结论前，让学生选下一步","AI 把容易出错的判断改成定帧题，<strong>每次只问一步，用常见误解设计干扰项。</strong>第 7 题停在算出剩余部分的截面积 h² 时，先让学生选几何体，再展示构造。","选正四棱柱，提示它的截面积不随高度变化。选圆锥，提醒学生对照刚才的圆截面公式 πh²。选对倒四棱锥后，继续演示边长为 h 的正方形怎样随高度变化。"]
+],[
+[22,"原课脚本 · Visual Studio Code","把讲解写成口播、板书和动画指令","AI 借助技能「<code>edu-math-video</code>」编写 <code>make_lesson.py</code>，按讲方法、读题、解题、点评组织脚本。<strong>每句讲解都对应画面上的动作。</strong>","以开场为例，<code>say</code> 保留字幕中的体积公式，<code>speak</code> 把分数改成口语读法，<code>do</code> 里的 <code>write</code> 把两个公式写到锥体和球的旁边。"],
+[17,"《祖暅原理求体积》预览 · 回顾与点评","生成可分享的审片预览","AI 用脚本生成 <code>lesson.json</code>，按试听配音的时长排好字幕、板书和动画，把 8 道互动题放到对应问句之后，打包成<strong>可独立播放的网页预览</strong>。","教研人员拖到提问处，检查画面是否提前给出答案，再分别试答错误和正确选项，确认提示和续播位置。","review"],
+[11,"半球与挖空的圆柱 · 复审预览","人工审片，标出问题再复查","<strong>推理与难度</strong>　教研人员独立验算，再按学生已学的知识逐步听讲。从长度比 x/H 到面积比 (x/H)²，要先说清截面与底面为什么相似。","<strong>画面与标注</strong>　检查公式是否截断、字幕是否遮挡图形。对照左图，核实半径从球心量起，两边的截面在同一高度。","check","<strong>字幕与读音</strong>　逐句核对字母、分数和上下标。教研人员记录时间点和修改意见，AI 修订脚本并重建预览，再由教研人员复查。"]
+],[
+[16,"《祖暅原理求体积》开场追问","用豆包配音，人工听完整片","审片通过后，AI 借助技能「<code>edu-math-video</code>」将定稿交给豆包配音。<strong>按正式音轨重新对齐字幕、板书、动画和提问位置。</strong>","教研人员从头听一遍，重点核对公式读音、提问后的停顿和音画同步。遇到错读，标出时间点，重配对应句子后复听。"],
+[23,"文件资源管理器 · 9 个分段视频","按提问位置导出分段","AI 导出整片，按 8 个提问位置切成 <strong>9 段视频</strong>，同步生成含题干、选项、答案、错选提示和段号的互动脚本。","教研人员抽听分段的首尾，确认上一段把问题问完，下一段才开始讲答案。"],
+[38,"爱学习海绵编辑器 · 向量法求空间距离综合","在爱学习上传分段、插入定帧题","AI 借助技能「<code>add-freeze-frame-interactions</code>」按题模找到课程，顺序上传分段。在互动管理平台逐题录入选项、设置答案，发布后按互动编号插入对应的两段视频之间。","左图是《向量法求空间距离综合》的实际时间轴。<strong>7 段视频之间有 6 道定帧题</strong>，末段后是片尾红包。保存后重新打开，逐段核对题目编号与位置。"],
+[40,"《空间距离最值》平台试播","在学生端试答，核对反馈和续播","AI 在平台预览里逐题测试错选、答对和续播。以《空间距离最值》为例，先选“只看 0≤y≤3”检查提示，再选“和 x 的范围取公共部分”，确认下一段能正常播放。","教研人员复核后续讲解。将 x＝3−3y 代入 0≤x≤3，得到 0≤y≤1，再与 0≤y≤3 取交集。"],
+[27,"爱学习课程列表 · 向量法求空间距离综合","提审、启用，回查上线状态","教研人员确认发布范围。AI 按视频编号核对课程名、版本和时长，提交审核。启用入口可用后，<strong>启用视频并回查审核与发布状态</strong>，记录视频编号。","需要挂载到学习方案时，AI 再按编号找到已同步的视频，放到第一道练习前，发布后重新打开方案核对顺序。"]
+]];
+
+const skillCodes=['<code>edu-math-video</code>','<code>add-freeze-frame-interactions</code>'];
+
+const materials=`<ol class="materials">
+ <li><span>①</span><div><strong>所需技能</strong>
+ <div class="input-skill"><b>讲解与成片</b>${skillCodes[0]}</div>
+ <div class="input-skill"><b>定帧与上线</b>${skillCodes[1]}</div></div></li>
+ <li><span>②</span><div>至少提供<strong>一个题模名称</strong>，最好附上左图的<strong>知识树</strong>。</div></li>
+ <li><span>③</span><div>明确<strong><a href=#study-scope data-scope-ref=祖暅原理 aria-haspopup=dialog>学习阶段和已学知识范围</a></strong>，避免讲解超纲。</div></li>
+ <li><span>④</span><div>建议提供<strong>本地题库</strong>。${window.parent!==window?'可在顶部「<button type="button" class="bank-link" data-open-bank>试题库 ↗</button>」检索原题。':'配套原题收录在作品集顶部的「试题库」。'}</div></li>
+</ol>`;
+let reviewBlob,reviewText;
+function reviewURL(){
+ if(!reviewBlob){
+  const packed='./01-media/23-review.html';
+  if(!packed.startsWith('data:'))return packed;
+  const binary=atob(packed.split(',')[1]),buf=new Uint8Array(binary.length);
+  for(let i=0;i<buf.length;i++)buf[i]=binary.charCodeAt(i);
+  reviewText=new TextDecoder().decode(buf);
+  reviewBlob=URL.createObjectURL(new Blob([buf],{type:'text/html;charset=utf-8'}));
+ }
+ return reviewBlob
+}
+function openReview(){
+ movie.pause();
+ $('reviewDialog').showModal();
+ const uri=reviewURL();
+ if(reviewText)$('reviewPane').srcdoc=reviewText;else $('reviewPane').src=uri;
+}
+$('reviewDialog').addEventListener('close',()=>{$('reviewPane').removeAttribute('src');$('reviewPane').removeAttribute('srcdoc')});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&$('reviewDialog').open)$('reviewDialog').close()});
+let activeStep=0,photoNo=0;
+const reviewPanel=()=>'<div class="reviewActions"><button onclick="openReview()">播放审片预览</button><a download="01-祖暅原理求体积可分享预览.html" href="'+reviewURL()+'">下载可分享文件 ↓</a></div>';
+const papers=[
+ ['房山一模','2021 年房山高三一模 · 第 10 题',[34,35]],
+ ['海淀一模','2021 年海淀高三一模 · 第 10 题',[30,31,32,33]],
+ ['陈经纶期中','2024 年陈经纶中学高一下期中 · 第 10 题',[36,37]],
+ ['筛选对比','候选题对比',[21]]
+];
+const galleryItems=walkthrough.flatMap((group,step)=>group.flatMap(item=>item[0]===1?[]:item[0]===21?papers.map((_,paper)=>({step,item,paper})):[{step,item}]));
+let paperIndex=0;
+function paperContent(j){
+ const [,name,ids]=papers[j];
+ return '<span class="paper-view paper-'+((j+1)%4)+'">'+ids.map((id,k)=>'<img src="'+pictures[id]+'" alt="'+name+' 第 '+(k+1)+' 幅">').join('')+'</span>'
+}
+function switchPaper(j){
+ paperIndex=j;
+ $('paperView').innerHTML=paperContent(j);
+ $('paperView').setAttribute('aria-label','放大查看'+papers[j][1]);
+ all('.paper-tabs button').forEach((b,k)=>b.setAttribute('aria-pressed',j===k))
+}
+const exercise=`<div class="exercise"><b>牟合方盖与球的体积</b>
+<p>在棱长为 4 的正方体内作两个互相垂直的内切圆柱，它们的公共部分叫作“牟合方盖”。正方体的内切球 <i>O</i> 恰好被牟合方盖包在里面。</p>
+<p>（1）用一个平行于正方体底面、到球心 <i>O</i> 的距离为 <i>h</i>（0 ≤ <i>h</i> &lt; 2）的平面截这两个几何体，求球的截面面积 <i>S</i>₁、牟合方盖的截面面积 <i>S</i>₂，以及 <i>S</i>₁ ∶ <i>S</i>₂。</p>
+<p>（2）取牟合方盖的八分之一，利用祖暅原理求牟合方盖的体积，进而求球 <i>O</i> 的体积。</p></div>`;
+function scene(id,cap,k){
+ if(id===1)return exercise;
+ const tabs=id===21?'<div class="paper-tabs" role="group" aria-label="候选题原卷">'+papers.map(([label,title],j)=>'<button aria-pressed="'+(j===0)+'" onclick="switchPaper('+j+')" title="'+title+'">'+label+'</button>').join('')+'</div>':'';
+ const btn='<button '+(id===21?'id="paperView" ':'')+'class="picture" onclick="showPhoto('+k+')" aria-label="放大查看'+(id===21?papers[0][1]:cap)+'">'+(id===21?paperContent(0):'<img src="'+pictures[id]+'" alt="'+cap+'">')+'</button>';
+ return tabs+btn+'<div class="source">'+(id===38?'<button onclick="showPhoto('+k+',false,true)">查看操作标注</button>':id===22?'<button onclick="showPhoto('+k+',true)">查看源代码</button>':'')+'<button onclick="showPhoto('+k+')" aria-label="放大第'+(k+1)+'幅图">查看大图 ↗</button></div>'
+}
+function stage(i,focus=false){
+ activeStep=i;paperIndex=0;
+ $('stepbody').innerHTML=walkthrough[i].map(([id,cap,title,first,second,mode,extra],k)=>`<article class="panel">
+ <div class="scene">${scene(id,cap,k)}</div>
+ <div class="explain"><h3>${mode==='inputs'?'':'<span>0'+(k+1)+'</span>'}${title}</h3>${mode==='inputs'?materials:'<p>'+first+'</p><p>'+second+'</p>'}${mode==='review'?reviewPanel():extra?'<p>'+extra+'</p>':''}</div></article>`).join('')+
+ '<button class="continue" onclick="stage('+(i+1)%labels.length+',true)">'+(i===labels.length-1?'回到输入环节 ↑':'下一步　'+labels[i+1]+' →')+'</button>';
+ all('#steps button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+ if(focus){$('process').scrollIntoView({block:'start',behavior:'instant'});all('#steps button')[i].focus({preventScroll:true})}
+}
+$('steps').innerHTML=labels.map((n,i)=>`<button aria-label="0${i+1} ${n}" onclick="stage(${i},true)"><span>0${i+1}</span>${n}</button>`).join('');stage(0);
+function browse(d,code=false){
+ photoNo=(photoNo+d+galleryItems.length)%galleryItems.length;
+ let {step,item:[id,cap,title],paper}=galleryItems[photoNo];
+ $('gphoto').hidden=id===21||code;
+ $('gscript').hidden=!code;
+ $('gpaper').hidden=id!==21;
+ $('gpaper').innerHTML=id===21?paperContent(paper):'';
+ if(code){$('gscript').scrollTop=0}else if(id!==21){$('gphoto').src=pictures[id];$('gphoto').alt=cap}
+ $('gname').textContent=id===21?papers[paper][1]:id===22?'make_lesson.py':labels[step]+'　/　'+title;
+ $('gcaption').textContent=(photoNo+1)+' / '+galleryItems.length;
+ $('gallery').scrollTop=0
+}
+function showPhoto(k,code=false,marked=false){
+ const entry=walkthrough[activeStep][k];
+ photoNo=galleryItems.findIndex(x=>x.item===entry)+(entry[0]===21?paperIndex:0);
+ browse(0,code);
+ if(marked&&entry[0]===38){
+  $('gphoto').src=pictures[39];$('gphoto').alt='海绵编辑器中添加互动的入口和第一个定帧位置';
+  $('gname').textContent='向量法求空间距离综合　/　添加互动与定帧位置'
+ }
+ $('gallery').showModal()
+}
+$('gallery').onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();browse(e.key==='ArrowRight'?1:-1)}};
+
+const search=$('search'),pad=i=>String(i).padStart(3,'0');
+const volumes=['必修第一册','必修第二册','选择性必修第一册','选择性必修第二册'];
+const chapters=volumes.flatMap(book=>[...new Set(library.filter(r=>r[2]===book).map(r=>r[3]))].sort((a,b)=>'一二三四五六七八九十'.indexOf(a[1])-'一二三四五六七八九十'.indexOf(b[1])).map(name=>({book,name,items:library.filter(r=>r[2]===book&&r[3]===name)})));
+let volume='';
+function bookSwitch(i){
+volume=volumes[i]||'';
+all('#books button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j-1));
+rows()
+}
+const bookNames=['全部册次',...volumes];
+$('books').innerHTML=bookNames.map((book,j)=>`<button onclick="bookSwitch(${j-1})">${book}<span></span></button>`).join('');
+const serial=new Map(library.map(([id],idx)=>[id,pad(idx+1)]));
+const course=([i,t,book,ch,len,n])=>`<div class="row"><span class="num">${serial.get(i)}</span><b>${t}</b><span>${mm(len)}</span><span>${n} 道互动</span>${tools?tools.links(i):i===25?'<button class="textbtn" style="margin:0" onclick="playDemo()">播放整集</button>':''}</div>`;
+function rows(){
+ const q=search.value.trim().toLowerCase(),filtering=!!q||!!(tools&&$('state').value);
+ const grouped=chapters.map(({book,name,items})=>({
+   book,name,items:items.filter(r=>[serial.get(r[0]),...r.slice(1,4)].join(' ').toLowerCase().includes(q)&&(!tools||tools.match(r[0])))
+ })).filter(c=>c.items.length);
+ all('#books button span').forEach((label,i)=>{
+   const group=i?grouped.filter(c=>c.book===bookNames[i]):grouped;
+   label.textContent=group.length+' 章 · '+group.reduce((sum,c)=>sum+c.items.length,0)+' 集';
+ });
+ let output='';
+ for(const book of volumes){
+  if(volume&&book!==volume)continue;
+  const sections=grouped.filter(c=>c.book===book);
+  if(!sections.length)continue;
+  const inside=sections.map(({name,items},index)=>{
+   const [unit,...parts]=name.split(' ');
+   return `<details ${filtering||volume&&index===0?'open':''}><summary><span class="unit">${unit}</span><b>${parts.join(' ')}</b><small>${items.length} 集</small><i></i></summary><div class="courses">${items.map(course).join('')}</div></details>`;
+  }).join('');
+  const num=sections.reduce((sum,c)=>sum+c.items.length,0);
+  output+=`<section class="bookgroup"><h3>${book}<small>${num} 集</small></h3>${inside}</section>`;
+ }
+ $('rows').innerHTML=output||'<p class="empty">没有匹配的课程。试试其他关键词或切换册次。</p>';
+}
+search.oninput=rows;if(tools)$('state').onchange=rows;bookSwitch(-1);
+function nav(){let list=all('.links a');let current=list.filter(a=>document.querySelector(a.hash).getBoundingClientRect().top<=145).pop()||list[0];list.forEach(a=>a.classList.toggle('active',a===current))}
+window.addEventListener('scroll',nav,{passive:true});nav()
+</script><!--scope-start--><style>body a[data-scope-ref]{font:inherit;color:#214aea;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;cursor:pointer}body a[data-scope-ref]:hover{text-decoration-thickness:2px}body a[data-scope-ref]::after{content:" ↗";font-size:.84em;white-space:nowrap}</style><script>(()=>{
+const dataset=[["必修1","集合与常用逻辑用语","1.1 集合","1.1.1 集合及其表示方法",1,"高一上","高一上","高一上","高一上"],["必修1","集合与常用逻辑用语","1.1 集合","1.1.2 集合的基本关系",1,"高一上","高一上","高一上","高一上"],["必修1","集合与常用逻辑用语","1.1 集合","1.1.3 集合的基本运算",1,"高一上","高一上","高一上","高一上"],["必修1","集合与常用逻辑用语","1.2 常用逻辑用语","1.2.1 命题与量词",1,"高一上","高一上","高一上","高一上"],["必修1","集合与常用逻辑用语","1.2 常用逻辑用语","1.2.2 全称量词命题与存在量词命题的否定",1,"高一上","高一上","高一上","高一上"],["必修1","集合与常用逻辑用语","1.2 常用逻辑用语","1.2.3 充分条件、必要条件",1,"高一上","高一上","高一上","高一上"],["必修1","等式与不等式","2.1 等式","2.1.1 等式的性质与方程的解集",2,"高一上","高一上","高一上","高一上"],["必修1","等式与不等式","2.1 等式","2.1.2 一元二次方程的解集及其根与系数的关系",2,"高一上","高一上","高一上","高一上"],["必修1","等式与不等式","2.1 等式","2.1.3 方程组的解集",2,"高一上","高一上","高一上","高一上"],["必修1","等式与不等式","2.2 不等式","2.2.1 不等式及其性质",2,"高一上","高一上","高一上","高一上"],["必修1","等式与不等式","2.2 不等式","2.2.2 不等式的解集",2,"高一上","高一上","高一上","高一上"],["必修1","等式与不等式","2.2 不等式","2.2.3 一元二次不等式的解法",2,"高一上","高一上","高一上","高一上"],["必修1","等式与不等式","2.2 不等式","2.2.4 均值不等式及其应用",2,"高一上","高一上","高一上","高一上"],["必修1","函数","3.1 函数的概念与性质","3.1.1 函数及其表示方法",3,"高一上","高一上","高一上","高一上"],["必修1","函数","3.1 函数的概念与性质","3.1.2 函数的单调性",3,"高一上","高一上","高一上","高一上"],["必修1","函数","3.1 函数的概念与性质","3.1.3 函数的奇偶性",3,"高一上","高一上","高一上","高一上"],["必修1","函数","3.2 函数与方程、不等式之间的关系",null,3,"高一上","高一上","高一上","高一上"],["必修1","函数","3.3 函数的应用（一）",null,3,"高一上","高一上","高一上","高一上"],["必修1","函数","3.4 数学建模活动：决定苹果的最佳出售时间点",null,3,"高一上","高一上","高一上","高一上"],["必修2","指数函数、对数函数与幂函数","4.1 指数与指数函数","4.1.1 实数指数幂及其运算",2,"高一上","高一上","高一上","高一上"],["必修2","指数函数、对数函数与幂函数","4.1 指数与指数函数","4.1.2 指数函数的性质与图象",2,"高一上","高一上","高一上","高一上"],["必修2","指数函数、对数函数与幂函数","4.2 对数与对数函数","4.2.1 对数运算",2,"高一上","高一上","高一上","高一上"],["必修2","指数函数、对数函数与幂函数","4.2 对数与对数函数","4.2.2 对数运算法则",2,"高一上","高一上","高一上","高一上"],["必修2","指数函数、对数函数与幂函数","4.2 对数与对数函数","4.2.3 对数函数的性质与图象",2,"高一上","高一上","高一上","高一上"],["必修2","指数函数、对数函数与幂函数","4.3 指数函数与对数函数的关系",null,2,"高一上","高一上","高一上","高一上"],["必修2","指数函数、对数函数与幂函数","4.4 幂函数",null,2,"高一上","高一上","高一上","高一上"],["必修2","指数函数、对数函数与幂函数","4.5 增长速度的比较",null,2,"高一上","高一上","高一上","高一上"],["必修2","指数函数、对数函数与幂函数","4.6 函数的应用（二）",null,2,"高一上","高一上","高一上","高一上"],["必修2","指数函数、对数函数与幂函数","4.7 数学建模活动：生长规律的描述",null,2,"高一上","高一上","高一上","高一上"],["必修2","统计与概率","5.1 统计","5.1.1 数据的收集",1,"高一上","高一上","高一上","高一上"],["必修2","统计与概率","5.1 统计","5.1.2 数据的数字特征",1,"高一上","高一上","高一上","高一上"],["必修2","统计与概率","5.1 统计","5.1.3 数据的直观表示",1,"高一上","高一上","高一上","高一上"],["必修2","统计与概率","5.1 统计","5.1.4 用样本估计总体",1,"高一上","高一上","高一上","高一上"],["必修2","统计与概率","5.2 数学探究活动：由编号样本估计总数及其模拟",null,1,"高一上","高一上","高一上","高一上"],["必修2","统计与概率","5.3 概率","5.3.1 样本空间与事件",1,"高一上","高一上","高一上","高一上"],["必修2","统计与概率","5.3 概率","5.3.2 事件之间的关系与运算",1,"高一上","高一上","高一上","高一上"],["必修2","统计与概率","5.3 概率","5.3.3 古典概型",1,"高一上","高一上","高一上","高一上"],["必修2","统计与概率","5.3 概率","5.3.4 频率与概率",1,"高一上","高一上","高一上","高一上"],["必修2","统计与概率","5.3 概率","5.3.5 随机事件的独立性",1,"高一上","高一上","高一上","高一上"],["必修2","统计与概率","5.4 统计与概率的应用",null,1,"高一上","高一上","高一上","高一上"],["必修2","平面向量初步","6.1 平面向量及其线性运算","6.1.1 向量的概念",1,"高一下","高一上","高一下","高一下"],["必修2","平面向量初步","6.1 平面向量及其线性运算","6.1.2 向量的加法",1,"高一下","高一上","高一下","高一下"],["必修2","平面向量初步","6.1 平面向量及其线性运算","6.1.3 向量的减法",1,"高一下","高一上","高一下","高一下"],["必修2","平面向量初步","6.1 平面向量及其线性运算","6.1.4 数乘向量",1,"高一下","高一上","高一下","高一下"],["必修2","平面向量初步","6.1 平面向量及其线性运算","6.1.5 向量的线性运算",1,"高一下","高一上","高一下","高一下"],["必修2","平面向量初步","6.2 向量基本定理与向量的坐标","6.2.1 向量基本定理",1,"高一下","高一上","高一下","高一下"],["必修2","平面向量初步","6.2 向量基本定理与向量的坐标","6.2.2 直线上向量的坐标及其运算",1,"高一下","高一上","高一下","高一下"],["必修2","平面向量初步","6.2 向量基本定理与向量的坐标","6.2.3 平面向量的坐标及其运算",1,"高一下","高一上","高一下","高一下"],["必修2","平面向量初步","6.3 平面向量线性运算的应用",null,1,"高一下","高一上","高一下","高一下"],["必修3","三角函数","7.1 任意角的概念与弧度制","7.1.1 角的推广",2,"高一下","高一下","高一下","高一下"],["必修3","三角函数","7.1 任意角的概念与弧度制","7.1.2 弧度制及其与角度制的换算",2,"高一下","高一下","高一下","高一下"],["必修3","三角函数","7.2 任意角的三角函数","7.2.1 三角函数的定义",2,"高一下","高一下","高一下","高一下"],["必修3","三角函数","7.2 任意角的三角函数","7.2.2 单位圆与三角函数线",2,"高一下","高一下","高一下","高一下"],["必修3","三角函数","7.2 任意角的三角函数","7.2.3 同角三角函数的基本关系式",2,"高一下","高一下","高一下","高一下"],["必修3","三角函数","7.2 任意角的三角函数","7.2.4 诱导公式",2,"高一下","高一下","高一下","高一下"],["必修3","三角函数","7.3 三角函数的性质与图象","7.3.1 正弦函数的性质与图象",2,"高一下","高一下","高一下","高一下"],["必修3","三角函数","7.3 三角函数的性质与图象","7.3.2 正弦型函数的性质与图象",2,"高一下","高一下","高一下","高一下"],["必修3","三角函数","7.3 三角函数的性质与图象","7.3.3 余弦函数的性质与图象",2,"高一下","高一下","高一下","高一下"],["必修3","三角函数","7.3 三角函数的性质与图象","7.3.4 正切函数的性质与图象",2,"高一下","高一下","高一下","高一下"],["必修3","三角函数","7.3 三角函数的性质与图象","7.3.5 已知三角函数值求角",2,"高一下","高一下","高一下","高一下"],["必修3","三角函数","7.4 数学建模活动：周期现象的描述",null,2,"高一下","高一下","高一下","高一下"],["必修3","向量的数量积与三角恒等变换","8.1 向量的数量积","8.1.1 向量数量积的概念",2,"高一下","高一下","高一下","高一下"],["必修3","向量的数量积与三角恒等变换","8.1 向量的数量积","8.1.2 向量数量积的运算律",2,"高一下","高一下","高一下","高一下"],["必修3","向量的数量积与三角恒等变换","8.1 向量的数量积","8.1.3 向量数量积的坐标运算",2,"高一下","高一下","高一下","高一下"],["必修3","向量的数量积与三角恒等变换","8.2 三角恒等变换","8.2.1 两角和与差的余弦",2,"高一下","高一下","高一下","高一下"],["必修3","向量的数量积与三角恒等变换","8.2 三角恒等变换","8.2.2 两角和与差的正弦、正切",2,"高一下","高一下","高一下","高一下"],["必修3","向量的数量积与三角恒等变换","8.2 三角恒等变换","8.2.3 倍角公式",2,"高一下","高一下","高一下","高一下"],["必修3","向量的数量积与三角恒等变换","8.2 三角恒等变换","8.2.4 三角恒等变换的应用",2,"高一下","高一下","高一下","高一下"],["必修4","解三角形","9.1 正弦定理与余弦定理","9.1.1 正弦定理",1,"高一下","高一下","高一下","高一下"],["必修4","解三角形","9.1 正弦定理与余弦定理","9.1.2 余弦定理",1,"高一下","高一下","高一下","高一下"],["必修4","解三角形","9.2 正弦定理与余弦定理的应用",null,1,"高一下","高一下","高一下","高一下"],["必修4","解三角形","9.3 数学探究活动：得到不可达两点之间的距离",null,1,"高一下","高一下","高一下","高一下"],["必修4","复数","10.1 复数及其几何意义","10.1.1 复数的概念",1,"高一下","高一下",null,"高一下"],["必修4","复数","10.1 复数及其几何意义","10.1.2 复数的几何意义",1,"高一下","高一下",null,"高一下"],["必修4","复数","10.2 复数的运算","10.2.1 复数的加法与减法",1,"高一下","高一下",null,"高一下"],["必修4","复数","10.2 复数的运算","10.2.2 复数的乘法与除法",1,"高一下","高一下",null,"高一下"],["必修4","复数","*10.3 复数的三角形式及其运算",null,1,"高一下","高一下",null,"高一下"],["必修4","立体几何初步","11.1 空间几何体","11.1.1 空间几何体与斜二测画法",1,"高二上","高一下",null,"高二上"],["必修4","立体几何初步","11.1 空间几何体","11.1.2 构成空间几何体的基本元素",1,"高二上","高一下",null,"高二上"],["必修4","立体几何初步","11.1 空间几何体","11.1.3 多面体与棱柱",1,"高二上","高一下",null,"高二上"],["必修4","立体几何初步","11.1 空间几何体","11.1.4 棱锥与棱台",1,"高二上","高一下",null,"高二上"],["必修4","立体几何初步","11.1 空间几何体","11.1.5 旋转体",1,"高二上","高一下",null,"高二上"],["必修4","立体几何初步","11.1 空间几何体","11.1.6 祖暅原理与几何体的体积",1,"高二上","高一下",null,"高二上"],["必修4","立体几何初步","11.2 平面的基本事实与推论",null,1,"高二上","高一下",null,"高二上"],["必修4","立体几何初步","11.3 空间中的平行关系","11.3.1 平行直线与异面直线",1,"高二上","高一下",null,"高二上"],["必修4","立体几何初步","11.3 空间中的平行关系","11.3.2 直线与平面平行",1,"高二上","高一下",null,"高二上"],["必修4","立体几何初步","11.3 空间中的平行关系","11.3.3 平面与平面平行",1,"高二上","高一下",null,"高二上"],["必修4","立体几何初步","11.4 空间中的垂直关系","11.4.1 直线与平面垂直",1,"高二上","高一下",null,"高二上"],["必修4","立体几何初步","11.4 空间中的垂直关系","11.4.2 平面与平面垂直",1,"高二上","高一下",null,"高二上"],["选必修1","空间向量与立体几何","1.1 空间向量及其运算","1.1.1 空间向量及其运算",3,"高二上","高二上",null,"高二上"],["选必修1","空间向量与立体几何","1.1 空间向量及其运算","1.1.2 空间向量基本定理",3,"高二上","高二上",null,"高二上"],["选必修1","空间向量与立体几何","1.1 空间向量及其运算","1.1.3 空间向量的坐标与空间直角坐标系",3,"高二上","高二上",null,"高二上"],["选必修1","空间向量与立体几何","1.2 空间向量在立体几何中的应用","1.2.1 空间中的点、直线与空间向量",3,"高二上","高二上",null,"高二上"],["选必修1","空间向量与立体几何","1.2 空间向量在立体几何中的应用","1.2.2 空间中的平面与空间向量",3,"高二上","高二上",null,"高二上"],["选必修1","空间向量与立体几何","1.2 空间向量在立体几何中的应用","1.2.3 直线与平面的夹角",3,"高二上","高二上",null,"高二上"],["选必修1","空间向量与立体几何","1.2 空间向量在立体几何中的应用","1.2.4 二面角",3,"高二上","高二上",null,"高二上"],["选必修1","空间向量与立体几何","1.2 空间向量在立体几何中的应用","1.2.5 空间中的距离",3,"高二上","高二上",null,"高二上"],["选必修1","平面解析几何","2.1 坐标法",null,3,"高二上","高二上",null,"高二上"],["选必修1","平面解析几何","2.2 直线及其方程","2.2.1 直线的倾斜角与斜率",3,"高二上","高二上",null,"高二上"],["选必修1","平面解析几何","2.2 直线及其方程","2.2.2 直线的方程",3,"高二上","高二上",null,"高二上"],["选必修1","平面解析几何","2.2 直线及其方程","2.2.3 两条直线的位置关系",3,"高二上","高二上",null,"高二上"],["选必修1","平面解析几何","2.2 直线及其方程","2.2.4 点到直线的距离",3,"高二上","高二上",null,"高二上"],["选必修1","平面解析几何","2.3 圆及其方程","2.3.1 圆的标准方程",3,"高二上","高二上",null,"高二上"],["选必修1","平面解析几何","2.3 圆及其方程","2.3.2 圆的一般方程",3,"高二上","高二上",null,"高二上"],["选必修1","平面解析几何","2.3 圆及其方程","2.3.3 直线与圆的位置关系",3,"高二上","高二上",null,"高二上"],["选必修1","平面解析几何","2.3 圆及其方程","2.3.4 圆与圆的位置关系",3,"高二上","高二上",null,"高二上"],["选必修1","平面解析几何","2.4 曲线与方程",null,3,"高二上","高二上",null,"高二上"],["选必修1","平面解析几何","2.5 椭圆及其方程","2.5.1 椭圆的标准方程",3,"高二上","高二上",null,"高二上"],["选必修1","平面解析几何","2.5 椭圆及其方程","2.5.2 椭圆的几何性质",3,"高二上","高二上",null,"高二上"],["选必修1","平面解析几何","2.6 双曲线及其方程","2.6.1 双曲线的标准方程",3,"高二上","高二上",null,"高二上"],["选必修1","平面解析几何","2.6 双曲线及其方程","2.6.2 双曲线的几何性质",3,"高二上","高二上",null,"高二上"],["选必修1","平面解析几何","2.7 抛物线及其方程","2.7.1 抛物线的标准方程",3,"高二上","高二上",null,"高二上"],["选必修1","平面解析几何","2.7 抛物线及其方程","2.7.2 抛物线的几何性质",3,"高二上","高二上",null,"高二上"],["选必修1","平面解析几何","2.8 直线与圆锥曲线的位置关系",null,3,"高二上","高二上",null,"高二上"],["选必修2","排列、组合与二项式定理","3.1 排列与组合","3.1.1 基本计数原理",1,"高二下","高二上",null,"高二下"],["选必修2","排列、组合与二项式定理","3.1 排列与组合","3.1.2 排列与排列数",1,"高二下","高二上",null,"高二下"],["选必修2","排列、组合与二项式定理","3.1 排列与组合","3.1.3 组合与组合数",1,"高二下","高二上",null,"高二下"],["选必修2","排列、组合与二项式定理","3.2 数学探究活动：生日悖论的解释与模拟",null,1,"高二下","高二上",null,"高二下"],["选必修2","排列、组合与二项式定理","3.3 二项式定理与杨辉三角",null,1,"高二下","高二上",null,"高二下"],["选必修2","概率与统计","4.1 条件概率与事件的独立性","4.1.1 条件概率",2,"高二下","高二下",null,"高二下"],["选必修2","概率与统计","4.1 条件概率与事件的独立性","4.1.2 乘法公式与全概率公式",2,"高二下","高二下",null,"高二下"],["选必修2","概率与统计","4.1 条件概率与事件的独立性","4.1.3 独立性与条件概率的关系",2,"高二下","高二下",null,"高二下"],["选必修2","概率与统计","4.2 随机变量","4.2.1 随机变量及其与事件的联系",2,"高二下","高二下",null,"高二下"],["选必修2","概率与统计","4.2 随机变量","4.2.2 离散型随机变量的分布列",2,"高二下","高二下",null,"高二下"],["选必修2","概率与统计","4.2 随机变量","4.2.3 二项分布与超几何分布",2,"高二下","高二下",null,"高二下"],["选必修2","概率与统计","4.2 随机变量","4.2.4 随机变量的数字特征",2,"高二下","高二下",null,"高二下"],["选必修2","概率与统计","4.2 随机变量","4.2.5 正态分布",2,"高二下","高二下",null,"高二下"],["选必修2","概率与统计","4.3 统计模型","4.3.1 一元线性回归模型",2,"高二下","高二下",null,"高二下"],["选必修2","概率与统计","4.3 统计模型","4.3.2 独立性检验",2,"高二下","高二下",null,"高二下"],["选必修2","概率与统计","4.4 数学探究活动：了解高考选考科目的确定是否与性别有关",null,2,"高二下","高二下",null,"高二下"],["选必修3","数列","5.1 数列基础","5.1.1 数列的概念",3,"高二下","高二下",null,"高二下"],["选必修3","数列","5.1 数列基础","5.1.2 数列中的递推",3,"高二下","高二下",null,"高二下"],["选必修3","数列","5.2 等差数列","5.2.1 等差数列",3,"高二下","高二下",null,"高二下"],["选必修3","数列","5.2 等差数列","5.2.2 等差数列的前 n 项和",3,"高二下","高二下",null,"高二下"],["选必修3","数列","5.3 等比数列","5.3.1 等比数列",3,"高二下","高二下",null,"高二下"],["选必修3","数列","5.3 等比数列","5.3.2 等比数列的前 n 项和",3,"高二下","高二下",null,"高二下"],["选必修3","数列","5.4 数列的应用",null,3,"高二下","高二下",null,"高二下"],["选必修3","数列","*5.5 数学归纳法",null,3,"高二下","高二下",null,"高二下"],["选必修3","导数及其应用","6.1 导数","6.1.1 函数的平均变化率",3,"高二下","高二下",null,"高二下"],["选必修3","导数及其应用","6.1 导数","6.1.2 导数及其几何意义",3,"高二下","高二下",null,"高二下"],["选必修3","导数及其应用","6.1 导数","6.1.3 基本初等函数的导数",3,"高二下","高二下",null,"高二下"],["选必修3","导数及其应用","6.1 导数","6.1.4 求导法则及其应用",3,"高二下","高二下",null,"高二下"],["选必修3","导数及其应用","6.2 利用导数研究函数的性质","6.2.1 导数与函数的单调性",3,"高二下","高二下",null,"高二下"],["选必修3","导数及其应用","6.2 利用导数研究函数的性质","6.2.2 导数与函数的极值、最值",3,"高二下","高二下",null,"高二下"],["选必修3","导数及其应用","6.3 利用导数解决实际问题",null,3,"高二下","高二下",null,"高二下"],["选必修3","导数及其应用","6.4 数学建模活动：描述体重与脉搏率的关系",null,3,"高二下","高二下",null,"高二下"]];
+const host=document.createElement('div');
+const root=host.attachShadow({mode:'open'});
+document.body.append(host);
+root.innerHTML=`<style>
+*{box-sizing:border-box}
+dialog{padding:0;margin:auto;overflow:hidden;border:none;border-radius:15px;width:min(1180px,96vw);max-width:96vw;height:min(780px,91dvh);max-height:94dvh;box-shadow:0 28px 80px #051e3452;color:#1d2c39;background:white;font:14px/1.45 'Segoe UI','Microsoft YaHei',sans-serif}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#09152a80}
+.head,.filters,.terms,.meta{display:flex;align-items:center;gap:12px}
+.head{background:#12694d;color:white;padding:13px 19px}.head h2{font-size:18px;margin:0;font-weight:650}
+.book{width:25px;height:23px;display:grid;grid-template-columns:repeat(3,1fr);gap:2px;border:2px solid white;border-radius:3px;padding:2px}
+.book i{background:#fff}
+button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}button:focus-visible,input:focus-visible{outline:2px solid #eb9d36;outline-offset:-2px}
+#close{margin-left:auto;width:32px;height:32px;font-size:26px;line-height:1;border-radius:6px}
+#close:hover{background:#ffffff28}
+.filters{justify-content:space-between;flex-wrap:wrap;padding:13px 17px;gap:10px}
+.terms{background:#f1f5f3;gap:2px;padding:3px;border-radius:8px}
+.terms button{padding:7px 17px;border-radius:6px;font-weight:600;white-space:nowrap}
+.terms button[aria-pressed=true]{color:white;background:#147856}
+.terms button:hover:not([aria-pressed=true]){color:#12694d;background:white}
+input{border:1px solid #c9d7d0;padding:8px 12px;width:244px;max-width:100%;border-radius:7px}
+.grid{overflow:auto;overscroll-behavior:contain;flex:1;position:relative;border-block:1px solid #c6d5cd}
+table{border-spacing:0;table-layout:fixed;width:100%;min-width:1025px;font-size:13px;line-height:1.45}
+td,th{padding:9px 8px;overflow-wrap:anywhere;border-right:1px solid #d8e2dc;border-bottom:1px solid #d8e2dc;text-align:left;background:white}
+thead{position:sticky;top:0;z-index:3}thead tr:first-child th,tbody th{font:12px/1.4 'Segoe UI',sans-serif;background:#f2f5f4;color:#62766b;text-align:center;padding:4px}
+thead tr:nth-child(2) th{padding-block:7px;background:#e3f2eb;color:#154f3c;border-bottom:2px solid #a0c5b0}
+th:first-child{position:sticky;left:0;z-index:2}th:nth-child(n+6),td:nth-child(n+6){text-align:center}
+tbody tr:hover td{background:#f2f9f5}tbody tr.current td,tbody tr.current th{background:#e0f3e7;color:#135739;font-weight:600}tbody tr.current th{box-shadow:inset 4px 0 #13835e}
+tbody tr td.hit{background:#d5f1e3;color:#0c6745;font-weight:bold}
+.meta{padding:11px 16px;color:#57655e;justify-content:space-between;background:#f8faf9;font-size:13px}
+#count{white-space:nowrap;color:#12694d;font-weight:600}
+#empty{text-align:center;padding:40px 12px;color:#52655c}
+@media(max-width:780px){.filters{padding:9px}.terms{flex:1;width:100%;justify-content:space-between}.terms button{font-size:13px;flex:1;padding:8px 4px}input{width:100%;flex-basis:100%}.head{padding:8px 12px}.head h2{font-size:16px}.meta{padding:8px 12px;font-size:12px;flex-wrap:wrap;gap:4px}table{min-width:965px}}
+</style>
+<dialog aria-labelledby="bookTitle">
+<div class="head"><span class="book" aria-hidden="true">${'<i></i>'.repeat(9)}</span><h2 id="bookTitle">人教 B 版 · 学期进度表</h2><button type="button" id="close" aria-label="关闭学期进度表">×</button></div>
+<div class="filters"><div class="terms" role="group" aria-label="按学期筛选"></div><input type="search" placeholder="搜索章节或知识点" aria-label="搜索章节或知识点"></div>
+<div class="grid" tabindex="0" aria-label="课程进度表格">
+<table aria-label="各校高中数学教学进度">
+<colgroup>${[41,75,137,175,197,70,95,95,83,95].map(w=>'<col style="width:'+w+'px">').join('')}</colgroup>
+<thead><tr aria-hidden="true">${['','A','B','C','D','E','F','G','H','I'].map(c=>'<th>'+c+'</th>').join('')}</tr><tr>${['1','册别','章','节','小节','册内<br>重要性','23–24<br>海淀统考','23–24<br>西城统考','地大附中','23–24<br>人大附中'].map(c=>'<th scope="col">'+c+'</th>').join('')}</tr></thead><tbody></tbody></table>
+<div id="empty" hidden>未找到匹配内容，请换个关键词或切换学期。</div></div>
+<div class="meta"><span>按任一列匹配学期，空白表示原表未记录。已学范围以班级实际进度为准。</span><span id="count" role="status"></span></div>
+</dialog>`;
+const $=q=>root.querySelector(q),dlg=$('dialog'),grid=$('.grid'),body=$('tbody'),search=$('input');
+let term='',focusKey='',prev,overflow;
+const filters=['全部','高一上','高一下','高二上','高二下'].map((label,i)=>{
+ const b=document.createElement('button');b.type='button';b.textContent=label;
+ b.onclick=()=>{term=i?label:'';render()};$('.terms').append(b);return b
+});
+function render(locating=false){
+ filters.forEach((b,i)=>b.setAttribute('aria-pressed',term?b.textContent===term:i===0));
+ const query=search.value.trim().toLowerCase().replace(/\s/g,'');
+ body.replaceChildren();let match=null,count=0;
+ dataset.forEach((row,i)=>{
+  if(term&&!row.slice(5).includes(term))return;
+  if(query&&!row.slice(0,4).join('').replace(/\s/g,'').toLowerCase().includes(query))return;
+  count++;
+  const tr=document.createElement('tr'),th=document.createElement('th');
+  th.scope='row';th.textContent=i+2;tr.append(th);
+  if(!match&&row.slice(2,4).some(s=>s&&s.includes(focusKey))){tr.className='current';match=tr}
+  row.forEach((v,j)=>{const td=document.createElement('td');td.textContent=v??'';if(term&&j>=5&&v===term)td.className='hit';tr.append(td)});
+  body.append(tr)
+ });
+ $('#count').textContent=count+' / '+dataset.length+' 条';$('#empty').hidden=count!==0;
+ grid.scrollLeft=0;grid.scrollTop=locating&&match?Math.max(0,match.offsetTop-$('thead').offsetHeight-76):0;
+}
+function close(){dlg.close()}
+$('#close').onclick=close;
+dlg.onclick=e=>{if(e.target===dlg){const b=dlg.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)close()}};
+dlg.onclose=()=>{document.documentElement.style.overflow=overflow;prev?.focus({preventScroll:true})};
+search.addEventListener('input',()=>render());
+document.addEventListener('click',e=>{
+ const target=e.target.closest?.('a[data-scope-ref]');if(!target)return;
+ e.preventDefault();e.stopPropagation();prev=target;focusKey=target.dataset.scopeRef;
+ term='';search.value='';overflow=document.documentElement.style.overflow;
+ document.documentElement.style.overflow='hidden';dlg.showModal();render(true)
+},true)
+})();</script><!--scope-end--></body></html>
